@@ -14,7 +14,7 @@
 | 1 | Architecture | `docs/ARCHITECTURE.md` | Vite6+React19+TS 정적 SPA, `content/` 단일 정본, 빌드 타임 인덱서·검증기, 신규 백엔드/DB/인증 0 |
 | 2 | Repository Structure | `docs/ARCHITECTURE.md` §5 + 저장소 실물 | WO §4 트리 유지(`contents/`→`content/`만 변경), `web/`·`schemas/`·`scripts/`·`tests/`·`docs/` |
 | 3 | Metadata Contract | `docs/CONTENT_SCHEMA.md` + `schemas/*.schema.json` (10종) | 공통 14필드, 상태 6종, 공개 2종, 유형 확장 7종, ID 관계 그래프, 픽스처 8/8 PASS |
-| 4 | HD²LAB 테마 UI Mockup | `docs/ui-mockup/` + 스크린샷 | 실측 토큰·공식 `.mark`·실제 공개 콘텐츠로 Overview/3-panel 5종/Mobile |
+| 4 | HD²LAB 테마 UI Mockup | `docs/ui-mockup/` + 스크린샷 + `assets/og-contents-hub.png` | 실측 토큰·공식 `.mark`·실제 공개 콘텐츠로 Overview/3-panel 5종/Mobile, OG 카드 1200×630 |
 | 5 | Private/Public 배포 구조 | `docs/PUBLICATION_POLICY.md` + `ARCHITECTURE.md` §9 | 공개 = Public ∧ Published ∧ 유효 자산, 인덱서 단일 판정, `dist/` 2차 유출 검사 |
 
 ## 2. 스크린샷 (실제 렌더, 생성형 목업 아님)

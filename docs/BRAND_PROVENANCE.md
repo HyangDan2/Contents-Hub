@@ -136,6 +136,18 @@ Phase 02의 `web/public/assets/hd2lab/`에 그대로 복사합니다. 값을 새
 | 포커스 | `outline: 3px solid var(--accent); outline-offset: 3px` |
 | 공유 버튼 | 우하단 44~48px `#7C5CFF` 원형, `navigator.share` → 클립보드+토스트 |
 
+## 7.1 푸터 · About · 연락처 (추출값)
+
+| 항목 | 값 | 출처 (`9ae4fd9`) |
+| --- | --- | --- |
+| 푸터 | `© 2026 HD2Lab` · `Today n · Total n`(GoatCounter) · `GitHub ↗ · About · Analysis` | `index.html` L230~239 |
+| About | `https://hyangdan2.github.io/about/` — `HYPER DIMENSIONAL DESIGN LAB` / `Hello, World !` / `Explore ideas. Build systems. Expand possibilities.` | `about/index.html` |
+| 문의 메일 | `hyperdimensionaldesignlab@gmail.com` (`mailto:`) — 공용 문의용. 버튼에 노출하지 않고 링크만 둡니다 | `about/index.html` |
+| 방문자 | `GoatCounter` (`hd2lab.goatcounter.com`) — 허브 사이트에만 | `index.html` `<head>` |
+| 외부 링크 | `https://github.com/HyangDan2` | 푸터 |
+
+Contents Hub 푸터는 `© 2026 HD2Lab · Beyond Dimensions` + `HD2Lab ↗`(Web-HQ) + `About` 3요소로 단순하게 둡니다(중복 내비 금지, WO §7.1).
+
 ## 8. OG 메타데이터
 
 - 표준: `og:site_name=HD2Lab`, `og:title=HD2Lab | <name>`, `og:type=website`, `og:locale=ko_KR`, `og:url`, 1200×630 PNG, `twitter:card=summary_large_image`, `?v=` 캐시 버스터.

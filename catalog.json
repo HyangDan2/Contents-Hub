@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-10T00:00:00+09:00",
+  "audience": "public",
+  "source": {
+    "repo": "HyangDan2/Contents-Hub",
+    "branch": "main",
+    "commit": "0000000",
+    "generator": "build-content-index/1 (Phase 01 — placeholder, regenerated in Phase 02)"
+  },
+  "counts": {
+    "total": 0,
+    "by_type": {},
+    "by_status": {}
+  },
+  "items": [],
+  "projects": []
+}

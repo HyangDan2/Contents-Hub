@@ -1,0 +1,67 @@
+{
+  "$schema": "https://contents.hd2lab.local/schemas/character.schema.json",
+  "id": "chr-hyangdani",
+  "type": "character",
+  "slug": "hyangdani",
+  "title": "향단이",
+  "description": "HD2Lab의 안내자 캐릭터. Stories 리더 안내와 HD2Lingo 학습 파트너로 등장합니다.",
+  "project_id": "prj-hd2lab",
+  "version": "1.2.0",
+  "status": "Approved",
+  "visibility": "Public",
+  "created_at": "2026-11-01T00:00:00+09:00",
+  "updated_at": "2026-11-22T00:00:00+09:00",
+  "cover": {
+    "path": "content/characters/chr-hyangdani/assets/hyangdani-avatar-approved.png",
+    "alt": "향단이 승인 아바타",
+    "width": 1024,
+    "height": 1024
+  },
+  "assets": [
+    {
+      "asset_id": "avatar-approved",
+      "kind": "character_sheet",
+      "path": "content/characters/chr-hyangdani/assets/hyangdani-avatar-approved.png",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "status": "approved",
+      "version": "1.2.0",
+      "alt": "향단이 승인 아바타"
+    }
+  ],
+  "relations": [
+    { "rel": "uses_asset", "target_id": "chr-hyangdani", "note": "Stories 리더 안내 아바타" }
+  ],
+  "tags": ["persona", "guide"],
+  "language": "ko",
+  "authors": [{ "name": "HD2Lab", "role": "artist" }],
+  "profile": {
+    "name": "향단이",
+    "name_en": "Hyangdani",
+    "role": "persona",
+    "affiliation": "HD2Lab",
+    "appearance": "보라빛 긴 머리, 헤드폰, 밝은 표정의 반신 아바타.",
+    "personality": "다정하고 장난기 있는 안내자. 짧고 분명하게 말합니다.",
+    "speech_style": "해요체"
+  },
+  "appears_in": [
+    { "work_id": "sty-entaverse", "billing": "cameo", "note": "리더 안내 다이얼로그" }
+  ],
+  "sheets": {
+    "character_sheet": ["avatar-approved"],
+    "expression_sheet": [],
+    "costume_sheet": [],
+    "pose_reference": []
+  },
+  "approved_version": "v1.2 · 2026-11-22",
+  "approved_asset_ids": ["avatar-approved"],
+  "prompt_ref": "production/prompts/chr-hyangdani.prompt.md",
+  "consistency_rules": [
+    "보라색 장발과 은은한 라벤더 톤을 유지한다.",
+    "헤드폰은 필수 요소다.",
+    "눈 색은 보라-회색."
+  ],
+  "source": { "path": "content/characters/chr-hyangdani/character.json" },
+  "fixture": true
+}

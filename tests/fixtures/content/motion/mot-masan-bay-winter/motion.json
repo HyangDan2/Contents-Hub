@@ -1,0 +1,61 @@
+{
+  "$schema": "https://contents.hd2lab.local/schemas/motion.schema.json",
+  "id": "mot-masan-bay-winter",
+  "type": "motion",
+  "slug": "masan-bay-winter",
+  "title": "마산만 겨울 풍경 (Winter at Masan Bay)",
+  "description": "LJÓMA로 제작한 음악 비주얼라이저 영상. 마산만 겨울 풍경과 가사를 Floating Frame 레이아웃으로 합성했습니다.",
+  "project_id": "prj-hd2lab-firstflow",
+  "version": "1.0.0",
+  "status": "Approved",
+  "visibility": "Private",
+  "created_at": "2026-12-08T13:52:00+09:00",
+  "updated_at": "2026-12-08T13:52:00+09:00",
+  "cover": {
+    "path": "content/motion/mot-masan-bay-winter/assets/poster.png",
+    "alt": "마산만 겨울 풍경 영상 포스터",
+    "width": 1920,
+    "height": 1080
+  },
+  "assets": [
+    {
+      "asset_id": "poster",
+      "kind": "poster",
+      "path": "content/motion/mot-masan-bay-winter/assets/poster.png",
+      "mime": "image/png",
+      "width": 1920,
+      "height": 1080,
+      "status": "approved",
+      "version": "1.0.0"
+    },
+    {
+      "asset_id": "video-1080p",
+      "kind": "video",
+      "path": "content/motion/mot-masan-bay-winter/assets/masan-bay-floating-frame-1080p.mp4",
+      "mime": "video/mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration_sec": 179.033,
+      "bytes": 35759104,
+      "status": "approved",
+      "version": "1.0.0"
+    }
+  ],
+  "relations": [
+    { "rel": "sound_of", "target_id": "mus-first-flow-morning-light", "note": "임시 연결 — 실제 음원은 마산만 싱글" },
+    { "rel": "derived_from", "target_id": "chr-hyangdani" }
+  ],
+  "tags": ["liver", "music-video", "ljoma"],
+  "language": "ko",
+  "duration_sec": 179.033,
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "video": {
+    "provider": "ljoma",
+    "asset_id": "video-1080p",
+    "project_ref": "content/motion/mot-masan-bay-winter/assets/masan-bay-floating-frame.ljoma.json"
+  },
+  "poster_asset_id": "poster",
+  "source": { "path": "content/motion/mot-masan-bay-winter/motion.json" },
+  "fixture": true
+}

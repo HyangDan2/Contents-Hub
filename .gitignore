@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+web/node_modules/
+
+# build output
+dist/
+web/dist/
+dist-internal/
+web/public/data/_private/
+web/public/content/_private/
+
+# generated test artefacts
+qa-shots/
+playwright-report/
+test-results/
+coverage/
+
+# local / private preview
+.env
+.env.*
+private-notes/
+
+# OS
+.DS_Store
+Thumbs.db

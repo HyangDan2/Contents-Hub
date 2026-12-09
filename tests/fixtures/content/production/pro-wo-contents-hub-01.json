@@ -1,0 +1,35 @@
+{
+  "$schema": "https://contents.hd2lab.local/schemas/production.schema.json",
+  "id": "pro-wo-contents-hub-01",
+  "type": "production",
+  "slug": "wo-contents-hub-01",
+  "title": "WO-CONTENTS-HUB-01 · Contents Hub 구축",
+  "description": "HD²LAB Contents Hub 창작 자산 관리 플랫폼 구축 워크오더. Phase 01 조사·설계 후 PO Architecture Review에서 승인받고 Phase 02~04를 진행합니다.",
+  "project_id": "prj-hd2lab",
+  "version": "1.0.0",
+  "status": "In Production",
+  "visibility": "Private",
+  "created_at": "2026-12-09T23:50:00+09:00",
+  "updated_at": "2026-12-10T00:30:00+09:00",
+  "cover": null,
+  "assets": [],
+  "relations": [],
+  "tags": ["workorder", "contents-hub"],
+  "language": "ko",
+  "doc_type": "workorder",
+  "phase": "Phase 01 — Audit & Architecture",
+  "result": "pending",
+  "gate": "Checkpoint — PO Architecture Review",
+  "evidence": [
+    { "label": "ARCHITECTURE.md", "path": "docs/ARCHITECTURE.md" },
+    { "label": "CONTENT_SCHEMA.md", "path": "docs/CONTENT_SCHEMA.md" },
+    { "label": "PUBLICATION_POLICY.md", "path": "docs/PUBLICATION_POLICY.md" }
+  ],
+  "approvals": [],
+  "unverified": [
+    "원격 저장소 HyangDan2/Contents-Hub 미생성",
+    "GitHub Pages 경로 미배포 (현재 404)"
+  ],
+  "source": { "path": "production/workorders/WO-CONTENTS-HUB-01.md" },
+  "fixture": true
+}

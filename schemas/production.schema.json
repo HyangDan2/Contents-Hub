@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contents.hd2lab.local/schemas/production.schema.json",
+  "title": "HD²LAB Contents Hub — production record",
+  "description": "Work order, prompt, storyboard, QA report or release note. Lives in production/ and is never published (WO §5.8, §9).",
+  "allOf": [
+    { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/contentBase" },
+    { "properties": { "type": { "const": "production" } } }
+  ],
+  "required": ["type", "doc_type", "project_id", "phase"],
+  "properties": {
+    "doc_type": { "type": "string", "enum": ["workorder", "prompt", "storyboard", "qa", "release"] },
+    "project_id": { "type": "string", "pattern": "^prj-[a-z0-9][a-z0-9-]{1,48}$" },
+    "work_id": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/referenceId" },
+    "episode": { "type": "integer", "minimum": 1 },
+    "phase": { "type": "string", "maxLength": 60 },
+    "result": { "type": "string", "enum": ["pass", "fail", "hold", "pending", "not-run"], "default": "pending" },
+    "gate": { "type": "string", "maxLength": 120 },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string", "maxLength": 120 },
+          "path": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/path" },
+          "url": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/publicUrl" },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+        }
+      },
+      "default": []
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["by", "at", "decision"],
+        "properties": {
+          "by": { "type": "string", "maxLength": 80 },
+          "at": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/dateTime" },
+          "decision": { "type": "string", "enum": ["approved", "rejected", "changes-requested"] },
+          "note": { "type": "string", "maxLength": 400 }
+        }
+      },
+      "default": []
+    },
+    "unverified": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 300 },
+      "default": [],
+      "description": "Items explicitly left UNVERIFIED. They must not be reported as PASS."
+    }
+  },
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://contents.hd2lab.local/schemas/novel.schema.json",
+  "id": "nvl-7th-republic",
+  "type": "novel",
+  "slug": "the-7th-republic",
+  "title": "제7성간공화국",
+  "description": "20년간 은하를 지배하던 종신 총통이 암살당하고, 공화국은 거대한 권력의 공백에 빠진다. 충성과 배신, 음모와 무력이 뒤엉킨 수도성에서 하룻밤의 군사정변이 시작된다.",
+  "project_id": "prj-7th-republic",
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-11-05T00:00:00+09:00",
+  "updated_at": "2026-12-08T00:00:00+09:00",
+  "cover": {
+    "path": "content/novels/nvl-7th-republic/assets/cover.webp",
+    "alt": "제7성간공화국 표지",
+    "width": 640,
+    "height": 853
+  },
+  "assets": [
+    {
+      "asset_id": "cover",
+      "kind": "cover",
+      "path": "content/novels/nvl-7th-republic/assets/cover.webp",
+      "mime": "image/webp",
+      "width": 640,
+      "height": 853,
+      "status": "approved",
+      "version": "1.0.0",
+      "alt": "제7성간공화국 표지"
+    }
+  ],
+  "relations": [
+    { "rel": "related_to", "target_id": "wld-7th-republic", "note": "작품의 세계관" },
+    { "rel": "features", "target_id": "chr-sakishima-miyako" }
+  ],
+  "tags": ["sf", "political", "military", "original"],
+  "language": "ko",
+  "authors": [{ "name": "HD2Lab", "role": "author" }],
+  "genre": ["SF", "정치", "밀리터리"],
+  "word_count": 12400,
+  "reader": { "mode": "prose", "font_scale": 1 },
+  "serialization": { "state": "ongoing", "started_at": "2026-11-05" },
+  "canon": {
+    "pov": "3인칭 전지적",
+    "timeline_note": "성간력 360년대 초반 ~ 384년 08월 16일",
+    "canonical_version": "1.0.0"
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "프롤로그 — 공화국의 탄생",
+      "path": "content/novels/nvl-7th-republic/chapters/001-prologue.md",
+      "words": 3100,
+      "status": "Published",
+      "published_at": "2026-11-05T00:00:00+09:00",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/the-7th-republic/episodes/1/"
+    },
+    {
+      "number": 2,
+      "title": "일식회",
+      "path": "content/novels/nvl-7th-republic/chapters/002-eclipse-society.md",
+      "words": 3300,
+      "status": "Published",
+      "published_at": "2026-11-08T00:00:00+09:00",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/the-7th-republic/episodes/2/"
+    }
+  ],
+  "source": { "path": "content/novels/nvl-7th-republic/novel.json" },
+  "fixture": true
+}

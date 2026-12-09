@@ -1,0 +1,51 @@
+{
+  "$schema": "https://contents.hd2lab.local/schemas/music.schema.json",
+  "id": "mus-first-flow-morning-light",
+  "type": "music",
+  "slug": "morning-light",
+  "title": "Morning Light",
+  "description": "앨범 Firstflow의 1번 트랙. 아침의 빛을 담은 미디엄 템포의 곡입니다.",
+  "project_id": "prj-hd2lab-firstflow",
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-11-20T00:00:00+09:00",
+  "updated_at": "2026-11-20T00:00:00+09:00",
+  "cover": {
+    "path": "content/music/mus-first-flow-morning-light/assets/cover.png",
+    "alt": "Firstflow 앨범 커버",
+    "width": 1254,
+    "height": 1254
+  },
+  "assets": [],
+  "relations": [
+    { "rel": "related_to", "target_id": "chr-hyangdani", "note": "보컬 페르소나" }
+  ],
+  "tags": ["album", "firstflow"],
+  "language": "ko",
+  "authors": [{ "name": "Hyangdani", "role": "composer" }],
+  "album": "Firstflow",
+  "album_id": "firstflow",
+  "track_number": 1,
+  "duration_sec": 165.056,
+  "lyrics": {
+    "language": "ko"
+  },
+  "credits": [
+    { "name": "Hyangdani", "role": "vocal" },
+    { "name": "Hyangdani", "role": "producer" }
+  ],
+  "tools": ["Suno"],
+  "external": {
+    "provider": "sona",
+    "workspace_id": "a18acfda9788a5e3a03968e9",
+    "track_id": "03032f004b50d7f80193afd4",
+    "workspace_path": "/music/hyangdani-firstflow/",
+    "audio_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/03032f004b50d7f80193afd4/audio",
+    "cover_url": "https://hd2lab.duckdns.org/sona/api/v1/covers/a2672bd497e895ae2eb46727",
+    "lyrics_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/03032f004b50d7f80193afd4/lyrics",
+    "player_url": "https://hd2lab.duckdns.org/sona/"
+  },
+  "source": { "path": "content/music/mus-first-flow-morning-light/music.json" },
+  "fixture": true
+}

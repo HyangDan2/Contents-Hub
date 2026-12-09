@@ -1,0 +1,79 @@
+{
+  "$schema": "https://contents.hd2lab.local/schemas/story.schema.json",
+  "id": "sty-entaverse",
+  "type": "story",
+  "slug": "welcome-to-entaverse",
+  "title": "놀러와요 엔타버스",
+  "description": "엔타버스라는 가상 공간에서 벌어지는 늙크크들의 일상 이야기.",
+  "project_id": "prj-entaverse",
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-11-13T00:00:00+09:00",
+  "updated_at": "2026-12-07T00:00:00+09:00",
+  "cover": {
+    "path": "content/stories/sty-entaverse/assets/cover.webp",
+    "alt": "놀러와요 엔타버스 표지",
+    "width": 1024,
+    "height": 1536
+  },
+  "assets": [
+    {
+      "asset_id": "cover",
+      "kind": "cover",
+      "path": "content/stories/sty-entaverse/assets/cover.webp",
+      "mime": "image/webp",
+      "width": 1024,
+      "height": 1536,
+      "status": "approved",
+      "version": "1.0.0"
+    }
+  ],
+  "relations": [
+    { "rel": "set_in", "target_id": "wld-entaverse" },
+    { "rel": "derived_from", "target_id": "prj-entaverse", "version": "1.0.0" }
+  ],
+  "tags": ["webtoon", "comedy", "thriller"],
+  "language": "ko",
+  "authors": [{ "name": "HD2Lab", "role": "author" }, { "name": "HD2Lab", "role": "artist" }],
+  "format": "webtoon",
+  "production_spec": {
+    "width": 1080,
+    "height": 1920,
+    "safe_top": 0.1,
+    "safe_bottom": 0.12,
+    "cut_min_height": 1920,
+    "speech_bubble_rule": "화자별 말풍선 모양·꼬리 방향을 구분한다. 한 컷에 3개 이상 금지."
+  },
+  "episodes": [
+    {
+      "number": 1,
+      "title": "31억짜리 꿈",
+      "status": "Published",
+      "cut_count": 24,
+      "cuts": [],
+      "storyboard_ref": "production/storyboards/sty-entaverse/001.md",
+      "qa_ref": "production/qa/QA-sty-entaverse-001.md",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/1/",
+      "published_at": "2026-11-13T00:00:00+09:00"
+    },
+    {
+      "number": 9,
+      "title": "일을 왜 해? 육아휴직 쓰면 되지^^ ~ 나쁜 년들 전성시대 ~",
+      "status": "Published",
+      "cut_count": 28,
+      "cuts": [],
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/9/",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    }
+  ],
+  "external": {
+    "provider": "hd2-stories",
+    "work_slug": "welcome-to-entaverse",
+    "work_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/",
+    "status": "ongoing"
+  },
+  "publishing_cadence": "비정기",
+  "source": { "path": "content/stories/sty-entaverse/story.json" },
+  "fixture": true
+}

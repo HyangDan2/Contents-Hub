@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contents.hd2lab.local/schemas/catalog.schema.json",
+  "title": "HD²LAB Contents Hub — generated catalogue",
+  "description": "Output of scripts/build-content-index.mjs. Machine-written; never edited by hand. Public builds contain only visibility=Public AND status=Published records.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "generated_at", "source", "counts", "items", "projects"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "audience": { "type": "string", "enum": ["public", "internal"], "default": "public" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repo", "branch", "commit"],
+      "properties": {
+        "repo": { "type": "string", "const": "HyangDan2/Contents-Hub" },
+        "branch": { "type": "string", "maxLength": 80 },
+        "commit": { "type": "string", "pattern": "^[a-f0-9]{7,40}$" },
+        "generator": { "type": "string", "maxLength": 40 }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "by_type", "by_status"],
+      "properties": {
+        "total": { "type": "integer", "minimum": 0 },
+        "by_type": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "by_status": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "type", "slug", "title", "project_id", "status", "visibility", "updated_at", "detail"],
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string" },
+          "slug": { "type": "string" },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "project_id": { "type": ["string", "null"] },
+          "status": { "type": "string" },
+          "visibility": { "type": "string" },
+          "updated_at": { "type": "string", "format": "date-time" },
+          "cover": { "type": ["object", "null"] },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "detail": { "type": "string", "description": "Relative URL of the per-item JSON (data/items/<id>.json)." }
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "works"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "kind": { "type": "string" },
+          "counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "works": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "type", "title"],
+              "properties": {
+                "id": { "type": "string" },
+                "type": { "type": "string" },
+                "title": { "type": "string" },
+                "role": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

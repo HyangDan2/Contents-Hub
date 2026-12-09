@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contents.hd2lab.local/schemas/character.schema.json",
+  "title": "HD²LAB Contents Hub — character",
+  "description": "Character record: profile, sheet asset slots and the single approved art version that derivatives must reference (WO §5.3, §10).",
+  "allOf": [
+    { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/contentBase" },
+    { "properties": { "type": { "const": "character" } } }
+  ],
+  "required": ["type", "profile"],
+  "properties": {
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "role"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "name_en": { "type": "string", "maxLength": 80 },
+        "role": { "type": "string", "enum": ["protagonist", "antagonist", "supporting", "ensemble", "narrator", "persona", "other"] },
+        "age": { "type": "string", "maxLength": 40 },
+        "gender": { "type": "string", "maxLength": 40 },
+        "height_cm": { "type": "number", "minimum": 0, "maximum": 400 },
+        "affiliation": { "type": "string", "maxLength": 120 },
+        "appearance": { "type": "string", "maxLength": 800 },
+        "personality": { "type": "string", "maxLength": 800 },
+        "speech_style": { "type": "string", "maxLength": 400 }
+      }
+    },
+    "appears_in": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["work_id"],
+        "properties": {
+          "work_id": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/referenceId" },
+          "billing": { "type": "string", "enum": ["lead", "major", "minor", "cameo"] },
+          "note": { "type": "string", "maxLength": 200 }
+        }
+      },
+      "default": []
+    },
+    "sheets": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Asset IDs (see assets[].asset_id) grouped by sheet kind. Empty arrays mean the sheet is not produced yet, not that it is missing by mistake.",
+      "properties": {
+        "character_sheet": { "type": "array", "items": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/slug" }, "default": [] },
+        "expression_sheet": { "type": "array", "items": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/slug" }, "default": [] },
+        "costume_sheet": { "type": "array", "items": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/slug" }, "default": [] },
+        "pose_reference": { "type": "array", "items": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/slug" }, "default": [] }
+      }
+    },
+    "approved_version": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "Human-readable label of the approved art revision (for example 'v1.2 · 2026-11-28'). Must match an asset with status=approved.",
+      "default": ""
+    },
+    "approved_asset_ids": {
+      "type": "array",
+      "items": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/slug" },
+      "default": []
+    },
+    "prompt_ref": {
+      "type": "string",
+      "maxLength": 300,
+      "description": "production/prompts/<file>.prompt.md holding the generation prompt for this character."
+    },
+    "consistency_rules": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 300 },
+      "default": [],
+      "description": "Non-negotiable traits an image model must preserve (hair length, eye colour, scar position...)."
+    }
+  },
+  "unevaluatedProperties": false
+}

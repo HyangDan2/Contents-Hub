@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contents.hd2lab.local/schemas/story.schema.json",
+  "title": "HD²LAB Contents Hub — story (webtoon)",
+  "description": "Webtoon production record. Public reading stays on HD2 Stories; this document tracks episodes, cuts, storyboard/QA state and the original novel link (WO §5.5, §10).",
+  "allOf": [
+    { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/contentBase" },
+    { "properties": { "type": { "const": "story" } } }
+  ],
+  "required": ["type", "format", "production_spec", "episodes"],
+  "properties": {
+    "format": { "type": "string", "enum": ["webtoon", "webnovel", "motion-comic"] },
+    "production_spec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height", "safe_top", "safe_bottom"],
+      "properties": {
+        "width": { "type": "integer", "const": 1080 },
+        "height": { "type": "integer", "const": 1920 },
+        "safe_top": { "type": "number", "minimum": 0, "maximum": 0.5, "const": 0.1 },
+        "safe_bottom": { "type": "number", "minimum": 0, "maximum": 0.5, "const": 0.12 },
+        "cut_min_height": { "type": "integer", "minimum": 1920, "default": 1920 },
+        "speech_bubble_rule": { "type": "string", "maxLength": 300 }
+      },
+      "description": "Fixed by WO §10: 1080×1920 portrait, 10% top safe zone, 12% bottom safe zone."
+    },
+    "episodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["number", "title", "status"],
+        "properties": {
+          "number": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+          "status": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/status" },
+          "cut_count": { "type": "integer", "minimum": 0 },
+          "cuts": { "type": "array", "items": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/slug" }, "default": [] },
+          "storyboard_ref": { "type": "string", "maxLength": 300 },
+          "qa_ref": { "type": "string", "maxLength": 300 },
+          "prompt_refs": { "type": "array", "items": { "type": "string", "maxLength": 300 }, "default": [] },
+          "published_url": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/publicUrl" },
+          "published_at": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/dateTime" }
+        }
+      }
+    },
+    "external": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "work_slug"],
+      "properties": {
+        "provider": { "type": "string", "const": "hd2-stories" },
+        "work_slug": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/slug" },
+        "work_url": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/publicUrl" },
+        "status": { "type": "string", "enum": ["ongoing", "completed"] }
+      },
+      "description": "HD2 Stories is the reading origin (https://hd2lab.duckdns.org/stories/works/<slug>/). Never duplicated here."
+    },
+    "publishing_cadence": { "type": "string", "maxLength": 80 }
+  },
+  "unevaluatedProperties": false
+}

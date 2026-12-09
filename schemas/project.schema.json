@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contents.hd2lab.local/schemas/project.schema.json",
+  "title": "HD²LAB Contents Hub — project (original IP)",
+  "description": "One original IP: a novel and everything derived from it. The root of the relation graph.",
+  "allOf": [
+    { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/contentBase" },
+    { "properties": { "type": { "const": "project" } } }
+  ],
+  "required": ["type", "kind", "works"],
+  "properties": {
+    "kind": { "type": "string", "enum": ["series", "single", "universe", "anthology"] },
+    "synopsis": { "type": "string", "maxLength": 2000 },
+    "started_at": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/date" },
+    "canon_version": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/version" },
+    "works": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["work_id", "role"],
+        "properties": {
+          "work_id": { "$ref": "https://contents.hd2lab.local/schemas/common.schema.json#/$defs/referenceId" },
+          "role": { "type": "string", "enum": ["original", "adaptation", "soundtrack", "motion", "side-story", "art-book"] },
+          "note": { "type": "string", "maxLength": 200 }
+        }
+      }
+    },
+    "leads": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^chr-[a-z0-9][a-z0-9-]{1,48}$" },
+      "default": []
+    },
+    "world_id": { "type": "string", "pattern": "^wld-[a-z0-9][a-z0-9-]{1,48}$" },
+    "roadmap": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["phase", "status"],
+        "properties": {
+          "phase": { "type": "string", "maxLength": 60 },
+          "status": { "type": "string", "enum": ["planned", "active", "done", "hold"] },
+          "note": { "type": "string", "maxLength": 200 }
+        }
+      },
+      "default": []
+    }
+  },
+  "unevaluatedProperties": false
+}

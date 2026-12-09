@@ -1,0 +1,40 @@
+{
+  "$schema": "https://contents.hd2lab.local/schemas/project.schema.json",
+  "id": "prj-entaverse",
+  "type": "project",
+  "slug": "entaverse",
+  "title": "놀러와요 엔타버스",
+  "description": "엔타버스라는 가상 공간에서 벌어지는 늙크크들의 일상 이야기. 웹툰으로 연재 중이며 일상·코미디·스릴러 장르를 오갑니다.",
+  "project_id": null,
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-11-13T00:00:00+09:00",
+  "updated_at": "2026-12-07T00:00:00+09:00",
+  "cover": {
+    "path": "content/projects/prj-entaverse/assets/cover.webp",
+    "alt": "놀러와요 엔타버스 표지",
+    "width": 1024,
+    "height": 1536
+  },
+  "assets": [],
+  "relations": [
+    { "rel": "related_to", "target_id": "sty-entaverse", "note": "웹툰 연재작" }
+  ],
+  "tags": ["original-ip", "webtoon", "slice-of-life"],
+  "language": "ko",
+  "authors": [{ "name": "HD2Lab", "role": "author" }, { "name": "HD2Lab", "role": "artist" }],
+  "kind": "single",
+  "synopsis": "엔타버스라는 가상 공간에서 벌어지는 늙크크들의 일상 이야기.",
+  "started_at": "2026-11-13",
+  "canon_version": "1.0.0",
+  "works": [
+    { "work_id": "sty-entaverse", "role": "adaptation", "note": "웹툰" }
+  ],
+  "leads": [],
+  "roadmap": [
+    { "phase": "연재", "status": "active", "note": "9화 공개(2026-12-07)" }
+  ],
+  "source": { "path": "content/projects/prj-entaverse/project.json" },
+  "fixture": true
+}

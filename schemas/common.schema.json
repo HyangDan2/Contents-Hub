@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contents.hd2lab.local/schemas/common.schema.json",
+  "title": "HD²LAB Contents Hub — common definitions",
+  "description": "Shared value objects and enums for every content document (WO-CONTENTS-HUB-01 §6).",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^(prj|nvl|chr|wld|sty|mus|mot|pro)-[a-z0-9][a-z0-9-]{1,48}$",
+      "description": "Type-prefixed immutable identifier. prj=project, nvl=novel, chr=character, wld=world, sty=story, mus=music, mot=motion, pro=production."
+    },
+    "referenceId": {
+      "type": "string",
+      "pattern": "^[a-z]{3}-[a-z0-9][a-z0-9-]{1,48}$",
+      "description": "Any content ID referenced by a relation (same pattern as id, without the production type)."
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,48}$",
+      "description": "URL-safe segment. Unique per type; used by HashRouter routes."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "Semantic version of the content document, not of the asset file."
+    },
+    "dateTime": { "type": "string", "format": "date-time" },
+    "date": { "type": "string", "format": "date" },
+    "tag": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,31}$",
+      "description": "Lower-case kebab tag. Free vocabulary, no hierarchy."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Draft", "In Production", "Review", "Approved", "Published", "Archived"],
+      "description": "Lifecycle state. Only Published may reach a public build, and only together with visibility=Public."
+    },
+    "visibility": {
+      "type": "string",
+      "enum": ["Private", "Public"],
+      "description": "Audience of the record itself. Public is a necessary but not sufficient condition for publication."
+    },
+    "assetStatus": {
+      "type": "string",
+      "enum": ["approved", "experimental", "deprecated"],
+      "description": "Approved assets are the only ones an AI agent may reference for derivative work."
+    },
+    "path": {
+      "type": "string",
+      "maxLength": 512,
+      "pattern": "^(?!/)(?!.*\\.\\.)(?!.*://)[A-Za-z0-9._/-]+$",
+      "description": "Repository-relative path inside content/ or production/. Absolute URLs, protocol schemes and parent traversal are rejected."
+    },
+    "publicUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "Public https URL only. http, file, data and relative URLs are rejected."
+    },
+    "cover": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "alt"],
+      "properties": {
+        "path": {
+          "oneOf": [
+            { "$ref": "#/$defs/path" },
+            { "$ref": "#/$defs/publicUrl" }
+          ]
+        },
+        "alt": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 },
+        "focal": {
+          "type": "string",
+          "enum": ["center", "top", "bottom", "left", "right"],
+          "default": "center"
+        }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["asset_id", "kind", "status"],
+      "properties": {
+        "asset_id": { "$ref": "#/$defs/slug" },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "cover",
+            "character_sheet",
+            "expression_sheet",
+            "costume_sheet",
+            "pose_reference",
+            "cut",
+            "poster",
+            "video",
+            "audio",
+            "lyrics",
+            "document",
+            "other"
+          ]
+        },
+        "path": { "$ref": "#/$defs/path" },
+        "external_url": { "$ref": "#/$defs/publicUrl" },
+        "mime": {
+          "type": "string",
+          "enum": [
+            "image/webp", "image/png", "image/jpeg", "image/svg+xml",
+            "audio/mpeg", "audio/mp4", "audio/flac", "audio/wav", "audio/ogg",
+            "video/mp4", "video/webm",
+            "text/markdown", "text/plain", "application/json"
+          ]
+        },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 },
+        "duration_sec": { "type": "number", "minimum": 0 },
+        "bytes": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "status": { "$ref": "#/$defs/assetStatus" },
+        "version": { "$ref": "#/$defs/version" },
+        "caption": { "type": "string", "maxLength": 300 },
+        "alt": { "type": "string", "maxLength": 200 }
+      },
+      "oneOf": [
+        { "required": ["path"] },
+        { "required": ["external_url"] }
+      ],
+      "description": "Exactly one location source: repository path or public external URL."
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rel", "target_id"],
+      "properties": {
+        "rel": {
+          "type": "string",
+          "enum": [
+            "original_of",
+            "derived_from",
+            "features",
+            "set_in",
+            "sound_of",
+            "animated_from",
+            "sequel_of",
+            "prequel_of",
+            "related_to",
+            "uses_asset"
+          ]
+        },
+        "target_id": { "$ref": "#/$defs/referenceId" },
+        "version": { "$ref": "#/$defs/version" },
+        "note": { "type": "string", "maxLength": 200 }
+      },
+      "description": "Directed edge stored on the source document. Inverse edges are derived by the indexer; no need to duplicate both sides."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path"],
+      "properties": {
+        "path": { "$ref": "#/$defs/path" },
+        "commit": { "type": "string", "pattern": "^[a-f0-9]{7,40}$" },
+        "line": { "type": "integer", "minimum": 1 }
+      },
+      "description": "Filled by the indexer, not by authors."
+    },
+    "contentType": {
+      "type": "string",
+      "enum": ["project", "novel", "character", "world", "story", "music", "motion", "production"]
+    },
+    "contentBase": {
+      "type": "object",
+      "required": [
+        "id", "type", "slug", "title", "description", "version",
+        "status", "visibility", "created_at", "updated_at", "cover",
+        "assets", "relations", "tags"
+      ],
+      "properties": {
+        "$schema": { "type": "string" },
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "$ref": "#/$defs/contentType" },
+        "slug": { "$ref": "#/$defs/slug" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 1200 },
+        "project_id": {
+          "oneOf": [
+            { "type": "string", "pattern": "^prj-[a-z0-9][a-z0-9-]{1,48}$" },
+            { "type": "null" }
+          ],
+          "description": "Owning original-IP project. Null only for a project document itself."
+        },
+        "version": { "$ref": "#/$defs/version" },
+        "status": { "$ref": "#/$defs/status" },
+        "visibility": { "$ref": "#/$defs/visibility" },
+        "created_at": { "$ref": "#/$defs/dateTime" },
+        "updated_at": { "$ref": "#/$defs/dateTime" },
+        "cover": { "oneOf": [{ "$ref": "#/$defs/cover" }, { "type": "null" }] },
+        "assets": { "type": "array", "items": { "$ref": "#/$defs/asset" }, "default": [] },
+        "relations": { "type": "array", "items": { "$ref": "#/$defs/relation" }, "default": [] },
+        "tags": { "type": "array", "items": { "$ref": "#/$defs/tag" }, "uniqueItems": true, "default": [] },
+        "language": { "type": "string", "enum": ["ko", "en", "ja", "zh", "und"], "default": "ko" },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "role"],
+            "properties": {
+              "name": { "type": "string", "maxLength": 80 },
+              "role": { "type": "string", "enum": ["author", "artist", "composer", "producer", "agent", "editor"] },
+              "handle": { "type": "string", "maxLength": 80 }
+            }
+          },
+          "default": []
+        },
+        "source": { "$ref": "#/$defs/source" },
+        "fixture": {
+          "type": "boolean",
+          "default": false,
+          "description": "Test fixture flag. The indexer refuses any document with fixture=true in a release build."
+        }
+      }
+    },
+    "externalRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "url"],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "enum": ["hd2-stories", "sona", "ljoma", "youtube", "other"]
+        },
+        "url": { "$ref": "#/$defs/publicUrl" },
+        "public": { "type": "boolean", "default": true },
+        "note": { "type": "string", "maxLength": 300 }
+      }
+    }
+  }
+}

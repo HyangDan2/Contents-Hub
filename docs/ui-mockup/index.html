@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>HD2Lab | Contents Hub — Phase 01 UI Mockup</title>
+<meta name="description" content="HD²LAB Contents Hub — 원작 소설·캐릭터 원화·세계관·웹툰·음악·영상과 제작 산출물을 관리하고 열람하는 창작 자산 플랫폼. Phase 01 UI 시안." />
+<meta name="theme-color" content="#FAFAFD" />
+<meta name="color-scheme" content="light dark" />
+
+<meta property="og:site_name" content="HD2Lab" />
+<meta property="og:title" content="HD2Lab | Contents Hub" />
+<meta property="og:description" content="원작 소설·캐릭터 원화·세계관·웹툰·음악·영상과 제작 산출물을 한곳에서. Beyond Dimensions." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:image" content="./assets/og-contents-hub.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png" />
+<link rel="shortcut icon" href="./assets/favicon.ico" />
+
+<script>try{var h=localStorage.getItem('hd2-theme');document.documentElement.setAttribute('data-theme',h==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
+<link rel="stylesheet" href="./mockup.css" />
+</head>
+<body data-view="overview">
+
+<div class="app">
+  <header class="site-header">
+    <a class="brand" href="?view=overview" aria-label="HD2Lab Contents Hub 홈">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-name">HD2Lab</span>
+      <em>Contents Hub</em>
+    </a>
+
+    <nav class="header-nav" aria-label="콘텐츠 유형">
+      <a class="nav-tab is-current" href="?view=overview">Overview</a>
+      <a class="nav-tab" href="?view=novel">Novels</a>
+      <a class="nav-tab" href="?view=character">Characters</a>
+      <a class="nav-tab" href="?view=overview">Worlds</a>
+      <a class="nav-tab" href="?view=story">Stories</a>
+      <a class="nav-tab" href="?view=music">Music</a>
+      <a class="nav-tab" href="?view=motion">Motion</a>
+      <a class="nav-tab" href="?view=overview">Production</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-switch" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환">
+        <span class="thumb" aria-hidden="true"></span>
+        <svg class="ic" data-icon="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>
+        <svg class="ic" data-icon="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>
+      </button>
+      <button class="menu-button" type="button" aria-label="메뉴 열기">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-main">
+
+    <!-- ================= OVERVIEW ================= -->
+    <section class="view view-overview" aria-label="Overview">
+      <div class="mock-note"><b>Phase 01 UI Mockup</b><span class="note-body">· HD²LAB 실측 토큰·공식 로고 적용 · 예시는 HD2 Stories(공개 4작품)와 SONA Firstflow 앨범의 실제 공개 콘텐츠</span><span>WO-CONTENTS-HUB-01 §7 · 2026-12-10</span></div>
+
+      <div class="overview-body">
+        <aside class="rail" aria-label="프로젝트">
+          <div class="rail-head"><b>Library</b><span>8 items</span></div>
+          <ul class="rail-list">
+            <li><a class="rail-item is-current" href="#"><span class="rail-dot"></span>모든 콘텐츠<span class="count">8</span></a></li>
+          </ul>
+          <div class="rail-sep"></div>
+          <div class="rail-head"><b>Original IP</b><span>4</span></div>
+          <ul class="rail-list">
+            <li><a class="rail-item" href="#">놀러와요 엔타버스<span class="count">2</span></a></li>
+            <li><a class="rail-item" href="#">제7성간공화국<span class="count">2</span></a></li>
+            <li><a class="rail-item" href="#">HD2Lab Records<span class="count">2</span></a></li>
+            <li><a class="rail-item" href="#">HD2Lab persona<span class="count">1</span></a></li>
+          </ul>
+          <div class="rail-sep"></div>
+          <div class="rail-head"><b>Status</b><span>live</span></div>
+          <ul class="rail-list">
+            <li><a class="rail-item" href="#">Published<span class="count">6</span></a></li>
+            <li><a class="rail-item" href="#">Approved<span class="count">2</span></a></li>
+            <li><a class="rail-item" href="#">Review<span class="count">0</span></a></li>
+            <li><a class="rail-item" href="#">Draft<span class="count">0</span></a></li>
+          </ul>
+          <div class="rail-sep"></div>
+          <div class="rail-head"><b>Private only</b><span>1</span></div>
+          <ul class="rail-list">
+            <li><a class="rail-item" href="#">제작 산출물 · 프롬프트<span class="count">—</span></a></li>
+          </ul>
+        </aside>
+
+        <div class="library">
+          <div class="toolbar">
+            <label class="search">
+              <svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m13.6 13.6 3.4 3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              <input type="search" placeholder="제목·태그·ID 검색" aria-label="콘텐츠 검색" />
+            </label>
+            <div class="chips" role="group" aria-label="유형 필터">
+              <button class="chip is-on" type="button">전체</button>
+              <button class="chip" type="button">소설</button>
+              <button class="chip" type="button">캐릭터</button>
+              <button class="chip" type="button">세계관</button>
+              <button class="chip" type="button">웹툰</button>
+              <button class="chip" type="button">음악</button>
+              <button class="chip" type="button">모션</button>
+            </div>
+            <div class="toolbar-end">
+              <button class="select" type="button">상태: 전체
+                <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.8 3.5 5 6.7l3.2-3.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="select" type="button">최근 수정
+                <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.8 3.5 5 6.7l3.2-3.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="view-toggle" role="group" aria-label="보기 방식">
+                <button class="is-on" type="button" aria-label="그리드 보기">
+                  <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="1.5" width="5.5" height="5.5" rx="1.4" fill="currentColor"/><rect x="9" y="1.5" width="5.5" height="5.5" rx="1.4" fill="currentColor"/><rect x="1.5" y="9" width="5.5" height="5.5" rx="1.4" fill="currentColor"/><rect x="9" y="9" width="5.5" height="5.5" rx="1.4" fill="currentColor"/></svg>
+                </button>
+                <button type="button" aria-label="리스트 보기">
+                  <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13M1.5 8h13M1.5 13h13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-scroll">
+            <div class="section-row"><h2>Original IP</h2><span>원작과 파생 콘텐츠 8건 · Published 6 · Approved 2</span></div>
+            <div class="cards">
+              <a class="card" href="?view=story">
+                <div class="card-art">
+                  <img src="./assets/cover-entaverse.webp" alt="놀러와요 엔타버스 표지" />
+                  <span class="card-type">Stories · 웹툰</span>
+                  <span class="card-scope" title="공개"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 8h10.8M8 2.4c1.9 1.7 1.9 9.5 0 11.2M8 2.4c-1.9 1.7-1.9 9.5 0 11.2" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span>
+                </div>
+                <h3>놀러와요 엔타버스</h3>
+                <p>엔타버스에서 벌어지는 늙크크들의 일상</p>
+                <div class="meta"><span class="dot"></span>Published · 9화 · 2026-12-07</div>
+              </a>
+
+              <a class="card" href="?view=novel">
+                <div class="card-art">
+                  <img src="./assets/cover-7rep.webp" alt="제7성간공화국 표지" />
+                  <span class="card-type">Novel</span>
+                  <span class="card-scope" title="공개"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 8h10.8M8 2.4c1.9 1.7 1.9 9.5 0 11.2M8 2.4c-1.9 1.7-1.9 9.5 0 11.2" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span>
+                </div>
+                <h3>제7성간공화국</h3>
+                <p>총통 암살 이후 하룻밤의 군사정변</p>
+                <div class="meta"><span class="dot"></span>Published · 4화 · 2026-11-04</div>
+              </a>
+
+              <a class="card" href="?view=novel">
+                <div class="card-art">
+                  <img src="./assets/cover-hyangdan.webp" alt="향단이와 변사또 표지" />
+                  <span class="card-type">Novel</span>
+                  <span class="card-scope" title="공개"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 8h10.8M8 2.4c1.9 1.7 1.9 9.5 0 11.2M8 2.4c-1.9 1.7-1.9 9.5 0 11.2" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span>
+                </div>
+                <h3>향단이와 변사또</h3>
+                <p>이어질 수 없는 운명 · 판타지 드라마</p>
+                <div class="meta"><span class="dot"></span>Published · 4화 · 2026-10-31</div>
+              </a>
+
+              <a class="card" href="?view=story">
+                <div class="card-art">
+                  <img src="./assets/cover-valkyrie.webp" alt="Valkyrie Ashen Gate 표지" />
+                  <span class="card-type">Stories · 웹툰</span>
+                  <span class="card-scope" title="공개"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 8h10.8M8 2.4c1.9 1.7 1.9 9.5 0 11.2M8 2.4c-1.9 1.7-1.9 9.5 0 11.2" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span>
+                </div>
+                <h3>Valkyrie ~ Ashen Gate ~</h3>
+                <p>동명 게임을 원작으로 한 웹툰</p>
+                <div class="meta"><span class="dot"></span>Published · 1화</div>
+              </a>
+
+              <a class="card" href="?view=character">
+                <div class="card-art">
+                  <img src="./assets/chr-hyangdani.webp" alt="향단이 승인 아바타" />
+                  <span class="card-type">Character</span>
+                  <span class="card-scope" title="공개"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 8h10.8M8 2.4c1.9 1.7 1.9 9.5 0 11.2M8 2.4c-1.9 1.7-1.9 9.5 0 11.2" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span>
+                </div>
+                <h3>향단이</h3>
+                <p>HD2Lab 안내자 · persona</p>
+                <div class="meta"><span class="dot d-approved"></span>Approved · v1.2 · 2026-11-22</div>
+              </a>
+
+              <a class="card" href="?view=music">
+                <div class="card-art">
+                  <img src="./assets/cover-firstflow.webp" alt="Firstflow 앨범 커버" />
+                  <span class="card-type">Music</span>
+                  <span class="card-scope" title="공개"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.6 8h10.8M8 2.4c1.9 1.7 1.9 9.5 0 11.2M8 2.4c-1.9 1.7-1.9 9.5 0 11.2" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span>
+                </div>
+                <h3>Morning Light</h3>
+                <p>Firstflow · 1번 트랙 · 2:45</p>
+                <div class="meta"><span class="dot"></span>Published · SONA 연동</div>
+              </a>
+
+              <a class="card" href="?view=motion">
+                <div class="card-art">
+                  <img src="./assets/poster-masan.webp" alt="마산만 겨울 풍경 영상 포스터" />
+                  <span class="card-type">Motion</span>
+                  <span class="card-scope" title="비공개"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="7" width="8" height="6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.2 7V5.6a1.8 1.8 0 0 1 3.6 0V7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+                </div>
+                <h3>마산만 겨울 풍경</h3>
+                <p>LJÓMA 비주얼라이저 · 2:59</p>
+                <div class="meta"><span class="dot d-approved"></span>Approved · Private</div>
+              </a>
+
+              <a class="card" href="?view=overview">
+                <div class="card-art"><div class="ph">EV</div><span class="card-type">World</span></div>
+                <h3>엔타버스</h3>
+                <p>가상 공간 · 장소 1 · 사건 2</p>
+                <div class="meta"><span class="dot"></span>Published · 2026-12-07</div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="rightbar" aria-label="현황">
+          <div>
+            <h2 class="panel-title">제작 현황</h2>
+            <div class="stat-row"><span>Published</span><div class="bar"><i style="width:72%"></i></div><b>6</b></div>
+            <div class="stat-row"><span>Approved</span><div class="bar"><i class="muted" style="width:25%"></i></div><b>2</b></div>
+            <div class="stat-row"><span>Review</span><div class="bar"><i class="muted" style="width:2%"></i></div><b>0</b></div>
+            <div class="stat-row"><span>In Production</span><div class="bar"><i class="muted" style="width:6%"></i></div><b>0</b></div>
+            <div class="stat-row"><span>Draft</span><div class="bar"><i class="muted" style="width:2%"></i></div><b>0</b></div>
+          </div>
+
+          <div>
+            <h2 class="panel-title">최근 수정</h2>
+            <ul class="recent">
+              <li><a href="?view=story"><strong>놀러와요 엔타버스 · 9화</strong><small>2026-12-07 · sty-entaverse</small></a></li>
+              <li><a href="?view=motion"><strong>마산만 겨울 풍경</strong><small>2026-12-08 · mot-masan-winter</small></a></li>
+              <li><a href="?view=novel"><strong>제7성간공화국 · 제3화</strong><small>2026-11-04 · nvl-7th-republic</small></a></li>
+              <li><a href="?view=character"><strong>향단이 승인 원화 v1.2</strong><small>2026-11-22 · chr-hyangdani</small></a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="panel-title">공개 전환 대기</h2>
+            <div class="pending">
+              <b>마산만 겨울 풍경 · 공개 전환</b>
+              <span>Approved · Private → 공개하려면 공개 Asset URL 검증이 필요합니다.</span>
+              <span class="pill warn">Private 1건</span>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="panel-title">제작 중</h2>
+            <div class="pending">
+              <b>WO-CONTENTS-HUB-01</b>
+              <span>Phase 01 · Checkpoint — PO Architecture Review</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= NOVEL DETAIL ================= -->
+    <section class="view view-novel" aria-label="Novel detail">
+      <div class="mock-note"><b>3-Panel · Novel Reader</b><span class="note-body">· 왼쪽 회차 목록 / 가운데 원문 / 오른쪽 메타데이터·관련 콘텐츠</span><span>WO §7.3 · §5.2</span></div>
+      <div class="detail">
+        <aside class="pane pane-left" aria-label="회차 목록">
+          <div class="crumbs"><a href="?view=overview">Novels</a><span class="sep">/</span><span>제7성간공화국</span></div>
+          <div class="pane-head">Chapters <b>4</b></div>
+          <a class="list-item is-current" href="#">
+            <span class="no">01</span>
+            <span><strong>프롤로그 — 공화국의 탄생</strong><small>3,100자 · 2026-11-02</small><span class="tagline"><span class="mini is-pub">Published</span></span></span>
+          </a>
+          <a class="list-item" href="#">
+            <span class="no">02</span>
+            <span><strong>제1화 권력의 공백</strong><small>3,300자 · 2026-11-03</small></span>
+          </a>
+          <a class="list-item" href="#">
+            <span class="no">03</span>
+            <span><strong>제2화 제0호 벙커의 밤</strong><small>2,900자 · 2026-11-03</small></span>
+          </a>
+          <a class="list-item" href="#">
+            <span class="no">04</span>
+            <span><strong>제3화 국가비상군령</strong><small>3,100자 · 2026-11-04</small></span>
+          </a>
+        </aside>
+
+        <div class="pane pane-center">
+          <article class="reader">
+            <div class="reader-kicker">Novel · nvl-7th-republic · ch.01</div>
+            <h1>프롤로그 — 공화국의 탄생</h1>
+            <div class="byline">
+              <span>HD2Lab</span><span>·</span><span>2026-11-02</span><span>·</span><span>3,100자</span>
+              <div class="reader-controls">
+                <button class="rc-btn" type="button" aria-label="글자 작게">A−</button>
+                <button class="rc-btn" type="button" aria-label="글자 크게">A+</button>
+                <button class="rc-btn" type="button">Reader</button>
+              </div>
+            </div>
+
+            <div class="prose">
+              <p class="say">“공화국은 국민의 것이었다.</p>
+              <p class="say">적어도, 군인들이 그것을 구원하기 전까지는.”</p>
+              <p class="beat">성간력 384년 08월 16일 · 제7성간공화국 수도성, 오메가 돔 제0호 특수 벙커.</p>
+              <p>총성이 울렸다.</p>
+              <p>은백색으로 빛나는 만찬장의 바닥에 검붉은 피가 번졌다. 총통부 직속 근위방호대장, 쿠로사키 시즈카 중장. 방금 전까지 연방의 장성들을 향해 오만한 웃음을 짓고 있던 그녀가 가슴을 움켜쥔 채 쓰러졌다.</p>
+              <p>그 맞은편에는 연방중앙정보통제국장 타치바나 레이코 대장이 서 있었다. 그녀의 손에 들린 신경 임펄스 권총에서 푸른 잔광이 피어올랐다.</p>
+              <p class="say">“레이코.”</p>
+              <p>만찬장 깊숙한 곳에서 낮은 목소리가 흘러나왔다. 제7성간공화국 종신 총통, 사키시마 미야코. 거의 스무 해 동안 수백 개 행성의 운명을 결정해 온 여인이었다.</p>
+              <p>총통은 자리에서 일어나지도 않았다.</p>
+              <p class="say">“지금 네가 무슨 짓을 했는지 알고 있느냐?”</p>
+              <p>타치바나의 손이 떨렸다. <span class="say">“각하께서는…… 끝내 아무것도 모르시는군요.”</span></p>
+              <p class="fade">“총을 내려놓아라.” <span class="say">“이 나라가 어떻게 되었는지, 정녕 모르십니까?”</span> 사키시마의 눈동자에 냉기가 서렸다. <span class="say">“내가 이 나라를 세웠다.”</span></p>
+            </div>
+
+            <nav class="chapter-nav" aria-label="회차 이동">
+              <a href="#"><small>PREV</small><strong>표지 · 작품 정보</strong></a>
+              <a class="next" href="#"><small>NEXT</small><strong>제1화 권력의 공백</strong></a>
+            </nav>
+          </article>
+        </div>
+
+        <aside class="pane pane-right" aria-label="메타데이터">
+          <div class="pane-head">Metadata</div>
+          <div class="block">
+            <dl class="kv">
+              <dt>ID</dt><dd class="mono">nvl-7th-republic</dd>
+              <dt>유형</dt><dd>Novel · 원작</dd>
+              <dt>프로젝트</dt><dd>제7성간공화국</dd>
+              <dt>상태</dt><dd><span class="pill">Published</span></dd>
+              <dt>공개</dt><dd>Public</dd>
+              <dt>버전</dt><dd class="mono">1.0.0</dd>
+              <dt>수정</dt><dd class="mono">2026-12-08</dd>
+              <dt>분량</dt><dd>12,400자 · 4화</dd>
+            </dl>
+          </div>
+          <div class="block">
+            <h3>태그</h3>
+            <div class="tag-row"><span class="tag">sf</span><span class="tag">political</span><span class="tag">military</span><span class="tag">original</span></div>
+          </div>
+          <div class="block">
+            <h3>자산</h3>
+            <div class="asset-row">cover.webp <span class="pill soft">approved</span><span class="f">640×853</span></div>
+            <div class="asset-row">chapters/001-prologue.md<span class="f">md</span></div>
+          </div>
+          <div class="block">
+            <h3>관련 콘텐츠</h3>
+            <div class="rel-list">
+              <a class="rel" href="?view=overview">
+                <span class="sq"><div class="ph" style="font-size:12px">P7</div></span>
+                <span><b>제7성간공화국 (원작 IP)</b><small>original_of · Published</small></span>
+              </a>
+              <div class="rel">
+                <span class="sq"><div class="ph" style="font-size:10px">—</div></span>
+                <span><b>등장인물 원화</b><small>미등록 · Draft</small></span>
+              </div>
+              <div class="rel">
+                <span class="sq"><div class="ph" style="font-size:10px">—</div></span>
+                <span><b>웹툰 각색</b><small>미연결</small></span>
+              </div>
+            </div>
+          </div>
+          <p class="source-note"><b>원본</b> content/novels/nvl-7th-republic/novel.json<br />공개 열람: HD2 Stories <span class="mono">/stories/works/the-7th-republic/</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= CHARACTER DETAIL ================= -->
+    <section class="view view-character" aria-label="Character detail">
+      <div class="mock-note"><b>3-Panel · Character Sheet</b><span class="note-body">· 승인 원화와 실험 원화를 분리 표시 · 시트 슬롯은 미제작 상태를 그대로 보여 줍니다</span><span>WO §5.3 · §10</span></div>
+      <div class="detail">
+        <aside class="pane pane-left" aria-label="캐릭터 목록">
+          <div class="pane-head">Characters <b>1</b></div>
+          <div class="thumb-list">
+            <a class="thumb-item is-current" href="#">
+              <span class="sq"><img src="./assets/chr-hyangdani.webp" alt="" /></span>
+              <span><strong>향단이</strong><small>persona · Approved v1.2</small></span>
+            </a>
+            <div class="thumb-item">
+              <span class="sq"><div class="ph" style="font-size:11px">—</div></span>
+              <span><strong>등장인물 (미등록)</strong><small>원화 등록 대기 · Draft</small></span>
+            </div>
+          </div>
+        </aside>
+
+        <div class="pane pane-center">
+          <div class="char-wrap">
+            <div class="char-hero">
+              <div class="char-art">
+                <img src="./assets/chr-hyangdani.webp" alt="향단이 승인 아바타" />
+                <span class="char-badge">APPROVED · v1.2</span>
+              </div>
+              <div class="char-copy">
+                <div class="reader-kicker">Character · chr-hyangdani</div>
+                <h1>향단이</h1>
+                <div class="en">HYANGDANI · persona · HD2Lab</div>
+                <p>HD2Lab의 안내자 캐릭터. Stories 리더의 안내 다이얼로그와 HD2Lingo 학습 파트너로 등장합니다. 승인 아바타 1종이 기준 원화이며, 표정·의상·포즈 시트는 아직 제작되지 않았습니다.</p>
+                <div class="tag-row" style="margin-top:14px"><span class="tag">persona</span><span class="tag">guide</span><span class="tag">해요체</span></div>
+              </div>
+            </div>
+
+            <div class="sheet-tabs" role="tablist" aria-label="원화 시트">
+              <button class="sheet-tab is-on" type="button">Character Sheet 1</button>
+              <button class="sheet-tab" type="button">Expression 0</button>
+              <button class="sheet-tab" type="button">Costume 0</button>
+              <button class="sheet-tab" type="button">Pose 0</button>
+            </div>
+
+            <div class="sheet-grid">
+              <div class="sheet-slot is-filled"><img src="./assets/chr-hyangdani.webp" alt="향단이 승인 아바타" /></div>
+              <div class="sheet-slot"><b>EXPRESSION</b>시트 미제작</div>
+              <div class="sheet-slot"><b>COSTUME</b>시트 미제작</div>
+              <div class="sheet-slot"><b>POSE</b>레퍼런스 미제작</div>
+            </div>
+
+            <div class="section-row" style="margin:6px 0 0"><h2>일관성 규칙</h2><span>프롬프트에 그대로 넣는 고정값</span></div>
+            <div class="tag-row">
+              <span class="tag">보라색 장발 · 라벤더 톤 유지</span>
+              <span class="tag">헤드폰 필수</span>
+              <span class="tag">눈 색 보라-회색</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="pane pane-right" aria-label="프로필">
+          <div class="pane-head">Profile</div>
+          <div class="block">
+            <dl class="kv">
+              <dt>ID</dt><dd class="mono">chr-hyangdani</dd>
+              <dt>역할</dt><dd>persona · 안내자</dd>
+              <dt>소속</dt><dd>HD2Lab</dd>
+              <dt>상태</dt><dd><span class="pill info">Approved</span></dd>
+              <dt>공개</dt><dd>Public</dd>
+              <dt>승인 버전</dt><dd class="mono">v1.2 · 2026-11-22</dd>
+            </dl>
+          </div>
+          <div class="block">
+            <h3>승인 자산</h3>
+            <div class="asset-row">approved_asset_ids<span class="f">1</span></div>
+            <div class="asset-row">hyangdani-avatar-approved.png<span class="pill soft">approved</span></div>
+          </div>
+          <div class="block">
+            <h3>등장 작품</h3>
+            <div class="rel-list">
+              <a class="rel" href="?view=story">
+                <span class="sq"><img src="./assets/cover-entaverse.webp" alt="" /></span>
+                <span><b>놀러와요 엔타버스</b><small>cameo · 리더 안내</small></span>
+              </a>
+            </div>
+          </div>
+          <div class="block">
+            <h3>제작</h3>
+            <div class="asset-row">prompt_ref<span class="f">md</span></div>
+            <div class="asset-row">production/prompts/chr-hyangdani.prompt.md<span class="f">private</span></div>
+          </div>
+          <p class="source-note"><b>원본</b> content/characters/chr-hyangdani/character.json<br />실험 원화는 <span class="mono">status: experimental</span>로 등록하며 파생 작업의 기준이 될 수 없습니다.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= STORY (WEBTOON) DETAIL ================= -->
+    <section class="view view-story" aria-label="Stories detail">
+      <div class="mock-note"><b>3-Panel · Webtoon Reader</b><span class="note-body">· 회차 목록 / 1080×1920 컷 뷰어(세이프존 표시) / 제작·QA 상태</span><span>WO §5.5 · §10</span></div>
+      <div class="detail">
+        <aside class="pane pane-left" aria-label="회차 목록">
+          <div class="crumbs"><a href="?view=overview">Stories</a><span class="sep">/</span><span>놀러와요 엔타버스</span></div>
+          <div class="pane-head">Episodes <b>9</b></div>
+          <a class="list-item is-current" href="#">
+            <span class="no">09</span>
+            <span><strong>일을 왜 해? 육아휴직 쓰면 되지^^</strong><small>28컷 · 2026-12-07</small><span class="tagline"><span class="mini is-pub">Published</span></span></span>
+          </a>
+          <a class="list-item" href="#"><span class="no">08</span><span><strong>9년, 9초 ~ 열심히 왜 살아? ㅋㅋ ~</strong><small>2026-12-07</small></span></a>
+          <a class="list-item" href="#"><span class="no">07</span><span><strong>어차피 내 돈이잖아요 ~ 사라진 440만 원의 행방 ~</strong><small>2026-12-07</small></span></a>
+          <a class="list-item" href="#"><span class="no">06</span><span><strong>삼백따리 주제에</strong><small>2026-12-06</small></span></a>
+          <a class="list-item" href="#"><span class="no">05</span><span><strong>호출벨을 눌렀더니 갑자기 피의자가 된 건에 대해</strong><small>2026-11-18</small></span></a>
+          <a class="list-item" href="#"><span class="no">04</span><span><strong>삼하전자 ~나쁜놈들 전성시대~</strong><small>2026-11-14</small></span></a>
+          <a class="list-item" href="#"><span class="no">03</span><span><strong>충동은 영업, 책임은 고객센터</strong><small>2026-11-14</small></span></a>
+        </aside>
+
+        <div class="pane pane-center">
+          <div class="wt-stage">
+            <div class="wt-frame">
+              <img src="./assets/ep9-titlecard.webp" alt="9화 타이틀 카드" />
+              <div class="wt-cut">
+                <span class="safe"><span>SAFE 10%</span></span>
+                <div class="wire" aria-hidden="true">
+                  <span class="w-bubble"></span>
+                  <span class="w-fig"></span>
+                  <span class="w-bubble right"></span>
+                </div>
+                <b>CUT 01 · 1080 × 1920</b>
+                <span>컷 자산 대기 — Phase 02에서 실제 컷으로 표시</span>
+                <span class="safe bottom"><span>SAFE 12%</span></span>
+              </div>
+              <div class="wt-cut">
+                <div class="wire" aria-hidden="true">
+                  <span class="w-fig wide"></span>
+                  <span class="w-bubble right top"></span>
+                </div>
+                <b>CUT 02 · 1080 × 1920</b>
+                <span>화자별 말풍선 구분 · 씬 전환 시 카메라 구도 변경</span>
+              </div>
+            </div>
+            <p class="wt-note">Reader Mode는 세로 스크롤 컷 뷰어입니다. 컷 자산이 없을 때는 빈 프레임과 제작 상태를 그대로 보여 주며, 가짜 컷을 만들지 않습니다.</p>
+          </div>
+        </div>
+
+        <aside class="pane pane-right" aria-label="제작 상태">
+          <div class="pane-head">Production</div>
+          <div class="block">
+            <dl class="kv">
+              <dt>ID</dt><dd class="mono">sty-entaverse</dd>
+              <dt>형식</dt><dd>webtoon · 1080×1920</dd>
+              <dt>상태</dt><dd><span class="pill">Published</span></dd>
+              <dt>공개</dt><dd>Public · HD2 Stories</dd>
+              <dt>회차</dt><dd>9 / 9 Published</dd>
+              <dt>수정</dt><dd class="mono">2026-12-07</dd>
+            </dl>
+          </div>
+          <div class="block">
+            <h3>공개 열람 (정본)</h3>
+            <div class="asset-row">HD2 Stories<span class="f">work</span></div>
+            <div class="asset-row mono" style="font-size:10.5px">/stories/works/welcome-to-entaverse/</div>
+            <a class="select" href="#" style="margin-top:8px;justify-content:space-between;width:100%">작품 페이지 열기 <span>↗</span></a>
+          </div>
+          <div class="block">
+            <h3>제작 산출물</h3>
+            <div class="asset-row">storyboard 001<span class="pill soft">private</span></div>
+            <div class="asset-row">QA-sty-entaverse-001<span class="pill soft">PASS</span></div>
+            <div class="asset-row">prompt × 6<span class="f">md</span></div>
+          </div>
+          <div class="block">
+            <h3>관련</h3>
+            <div class="rel-list">
+              <a class="rel" href="?view=overview">
+                <span class="sq"><div class="ph" style="font-size:12px">EV</div></span>
+                <span><b>엔타버스</b><small>set_in · 세계관</small></span>
+              </a>
+              <div class="rel">
+                <span class="sq"><div class="ph" style="font-size:10px">—</div></span>
+                <span><b>원작 소설</b><small>미연결</small></span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= MUSIC DETAIL ================= -->
+    <section class="view view-music" aria-label="Music detail">
+      <div class="mock-note"><b>3-Panel · Music Player</b><span class="note-body">· 앨범·트랙 목록과 재생기 / 크레딧·가사·SONA 연동</span><span>WO §5.6</span></div>
+      <div class="detail">
+        <aside class="pane pane-left" aria-label="트랙 목록">
+          <div class="crumbs"><a href="?view=overview">Music</a><span class="sep">/</span><span>Firstflow</span></div>
+          <div class="pane-head">Tracks <b>5</b></div>
+          <a class="list-item is-current" href="#"><span class="no">01</span><span><strong>Morning Light</strong><small>2:45 · vocal</small></span></a>
+          <a class="list-item" href="#"><span class="no">02</span><span><strong>대본대로 안 돼</strong><small>3:00 · vocal</small></span></a>
+          <a class="list-item" href="#"><span class="no">03</span><span><strong>어머 어쩌지</strong><small>3:02 · vocal</small></span></a>
+          <a class="list-item" href="#"><span class="no">04</span><span><strong>분홍빛 걸음</strong><small>2:59 · vocal</small></span></a>
+          <a class="list-item" href="#"><span class="no">05</span><span><strong>그 계절의 우리</strong><small>2:33 · vocal</small></span></a>
+          <div class="pane-head" style="border-top:1px solid var(--line-soft)">Albums <b>2</b></div>
+          <a class="list-item" href="#"><span class="no">A</span><span><strong>Masan Gulf (Special Single)</strong><small>마산만 겨울 풍경 · 2:59</small></span></a>
+          <a class="list-item" href="#"><span class="no">B</span><span><strong>VALKYRIE EIRA: SKYBREAK</strong><small>Trailer Theme · 2:52</small></span></a>
+        </aside>
+
+        <div class="pane pane-center">
+          <div class="music-wrap">
+            <div class="album-head">
+              <div class="album-art"><img src="./assets/cover-firstflow.webp" alt="Firstflow 앨범 커버" /></div>
+              <div class="album-copy">
+                <div class="reader-kicker">Music · mus-first-flow-morning-light</div>
+                <h1>Morning Light</h1>
+                <div class="sub">Firstflow · 1번 트랙 · Hyangdani · 2:45</div>
+                <div class="player">
+                  <div class="player-row">
+                    <button class="play-btn" type="button" aria-label="재생">
+                      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6 13 8l-8.5 5.4Z" fill="currentColor"/></svg>
+                    </button>
+                    <span class="track-pos">1:03</span>
+                    <div class="progress"><i></i><u></u></div>
+                    <span class="track-pos">2:45</span>
+                  </div>
+                  <div class="tag-row"><span class="pill">SONA 연동</span><span class="pill soft">LRC 있음</span><span class="pill soft">Published</span></div>
+                </div>
+              </div>
+            </div>
+
+            <table class="track-table">
+              <thead><tr><th></th><th>Title</th><th>Album</th><th>Length</th></tr></thead>
+              <tbody>
+                <tr class="is-playing"><td class="n"><span class="eq"><i></i><i></i><i></i></span></td><td>Morning Light</td><td>Firstflow</td><td class="dur">2:45</td></tr>
+                <tr><td class="n">02</td><td>대본대로 안 돼</td><td>Firstflow</td><td class="dur">3:00</td></tr>
+                <tr><td class="n">03</td><td>어머 어쩌지</td><td>Firstflow</td><td class="dur">3:02</td></tr>
+                <tr><td class="n">04</td><td>분홍빛 걸음</td><td>Firstflow</td><td class="dur">2:59</td></tr>
+                <tr><td class="n">05</td><td>그 계절의 우리</td><td>Firstflow</td><td class="dur">2:33</td></tr>
+              </tbody>
+            </table>
+            <p class="wt-note" style="text-align:left">음원 파일은 저장소에 복제하지 않고 SONA 공개 API를 참조합니다. 재생 실패 시에도 트랙 정보와 앨범 정보는 유지됩니다.</p>
+          </div>
+        </div>
+
+        <aside class="pane pane-right" aria-label="음악 정보">
+          <div class="pane-head">Track</div>
+          <div class="block">
+            <dl class="kv">
+              <dt>ID</dt><dd class="mono">mus-first-flow-morning-light</dd>
+              <dt>앨범</dt><dd>Firstflow</dd>
+              <dt>길이</dt><dd class="mono">165.056s</dd>
+              <dt>상태</dt><dd><span class="pill">Published</span></dd>
+              <dt>공개</dt><dd>Public</dd>
+              <dt>가사</dt><dd>LRC · ko</dd>
+            </dl>
+          </div>
+          <div class="block">
+            <h3>크레딧</h3>
+            <div class="asset-row">Hyangdani<span class="f">vocal</span></div>
+            <div class="asset-row">Hyangdani<span class="f">producer</span></div>
+            <div class="asset-row">Suno<span class="f">tool</span></div>
+          </div>
+          <div class="block">
+            <h3>외부 연동 (SONA)</h3>
+            <div class="asset-row mono" style="font-size:10.5px">/sona/api/v1/tracks/03032f…afd4</div>
+            <div class="asset-row">workspace<span class="f">Firstflow</span></div>
+            <div class="asset-row">플레이어<span class="f">/sona/ ↗</span></div>
+          </div>
+          <div class="block">
+            <h3>관련</h3>
+            <div class="rel-list">
+              <a class="rel" href="#">
+                <span class="sq"><img src="./assets/cover-firstflow.webp" alt="" /></span>
+                <span><b>Firstflow (앨범)</b><small>album · 5 tracks</small></span>
+              </a>
+              <a class="rel" href="?view=character">
+                <span class="sq"><img src="./assets/chr-hyangdani.webp" alt="" /></span>
+                <span><b>향단이</b><small>vocal persona</small></span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= MOTION DETAIL ================= -->
+    <section class="view view-motion" aria-label="Motion detail">
+      <div class="mock-note"><b>3-Panel · Video Viewer</b><span class="note-body">· 포스터·재생기 / 렌더·프로젝트 정보 / 관련 음악·원작</span><span>WO §5.7</span></div>
+      <div class="detail">
+        <aside class="pane pane-left" aria-label="영상 목록">
+          <div class="crumbs"><a href="?view=overview">Motion</a><span class="sep">/</span><span>마산만 겨울 풍경</span></div>
+          <div class="pane-head">Motions <b>1</b></div>
+          <div class="thumb-list">
+            <a class="thumb-item is-current" href="#">
+              <span class="sq" style="width:44px;height:30px"><img src="./assets/poster-masan.webp" alt="" /></span>
+              <span><strong>마산만 겨울 풍경</strong><small>2:59 · 1920×1080</small></span>
+            </a>
+          </div>
+          <div class="pane-head" style="border-top:1px solid var(--line-soft)">Exports <b>2</b></div>
+          <a class="list-item" href="#"><span class="no">MP4</span><span><strong>masan-bay-floating-frame-1080p</strong><small>H.264 · AAC · 34.1 MiB</small></span></a>
+          <a class="list-item" href="#"><span class="no">LJ</span><span><strong>프로젝트 파일</strong><small>.ljoma.json · 스튜디오 로드 검증</small></span></a>
+        </aside>
+
+        <div class="pane pane-center">
+          <div class="motion-wrap">
+            <div class="video-shell">
+              <img src="./assets/poster-masan.webp" alt="마산만 겨울 풍경 포스터" />
+              <div class="scrim"></div>
+              <div class="play-overlay">
+                <span><svg width="26" height="26" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6 13 8l-8.5 5.4Z" fill="currentColor"/></svg></span>
+              </div>
+              <div class="video-controls">
+                <div class="vc-row">
+                  <div class="vc-progress"><i></i></div>
+                  <span class="vc-time">0:21 / 2:59</span>
+                </div>
+                <div class="vc-row">
+                  <button class="vc-play" type="button" aria-label="재생"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.6 13 8l-8.5 5.4Z" fill="currentColor"/></svg></button>
+                  <button class="vc-btn" type="button" aria-label="음량"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6.2h2.4L8.8 3v10L5.4 9.8H3Z" fill="currentColor"/><path d="M11 6.2a2.6 2.6 0 0 1 0 3.6" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg></button>
+                  <span class="vc-time" style="margin-left:2px">Floating Frame · Lyric Focus</span>
+                  <button class="vc-btn" type="button" aria-label="전체 화면" style="margin-left:auto"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg></button>
+                </div>
+              </div>
+            </div>
+            <div class="section-row" style="margin:2px 0 0"><h2>마산만 겨울 풍경 (Winter at Masan Bay)</h2><span>Hyangdani · HD2Lab Records · Special Single</span></div>
+            <p class="wt-note" style="text-align:left;max-width:none">LJÓMA로 렌더한 뮤직 비주얼라이저입니다. 마산만 겨울 풍경 위에 앨범 커버를 플로팅 프레임으로 띄우고 가사를 포커스 라인에 맞춰 표시합니다.</p>
+          </div>
+        </div>
+
+        <aside class="pane pane-right" aria-label="영상 정보">
+          <div class="pane-head">Render</div>
+          <div class="block">
+            <dl class="kv">
+              <dt>ID</dt><dd class="mono">mot-masan-bay-winter</dd>
+              <dt>길이</dt><dd class="mono">179.033s</dd>
+              <dt>해상도</dt><dd class="mono">1920×1080 · 30fps</dd>
+              <dt>코덱</dt><dd>H.264 / AAC</dd>
+              <dt>상태</dt><dd><span class="pill info">Approved</span></dd>
+              <dt>공개</dt><dd>Private → 공개 검토</dd>
+            </dl>
+          </div>
+          <div class="block">
+            <h3>출처</h3>
+            <div class="asset-row">LJÓMA<span class="f">PKPilot0021</span></div>
+            <div class="asset-row">.ljoma.json<span class="f">project</span></div>
+            <div class="asset-row">렌더 로그<span class="pill soft">0 error</span></div>
+          </div>
+          <div class="block">
+            <h3>관련</h3>
+            <div class="rel-list">
+              <a class="rel" href="?view=music">
+                <span class="sq"><div class="ph" style="font-size:11px">MG</div></span>
+                <span><b>Masan Gulf (싱글)</b><small>sound_of · Music</small></span>
+              </a>
+              <a class="rel" href="?view=character">
+                <span class="sq"><img src="./assets/chr-hyangdani.webp" alt="" /></span>
+                <span><b>향단이</b><small>related_to · persona</small></span>
+              </a>
+            </div>
+          </div>
+          <p class="source-note"><b>원본</b> content/motion/mot-masan-bay-winter/motion.json<br />비공개 상태에서는 공개 빌드에 포함되지 않습니다.</p>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="tabbar" aria-label="모바일 메뉴">
+    <a class="is-current" href="?view=overview"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.4" y="2.4" width="6.4" height="6.4" rx="1.6" fill="currentColor"/><rect x="11.2" y="2.4" width="6.4" height="6.4" rx="1.6" fill="currentColor"/><rect x="2.4" y="11.2" width="6.4" height="6.4" rx="1.6" fill="currentColor"/><rect x="11.2" y="11.2" width="6.4" height="6.4" rx="1.6" fill="currentColor"/></svg>Library</a>
+    <a href="?view=novel"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.2 3.6h5.2a2 2 0 0 1 2 2v10.8H5.2a2 2 0 0 1-2-2Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16.8 3.6h-3.2a2 2 0 0 0-2 2v10.8h3.2a2 2 0 0 0 2-2Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Novels</a>
+    <a href="?view=story"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.6" y="4" width="14.8" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.4 7.4h9.2M5.4 10.4h9.2M5.4 13.4h5.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Stories</a>
+    <a href="?view=music"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.4 14.6V5.4l8-1.6v9.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="5.4" cy="15" r="2.1" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="13.6" cy="13.4" r="2.1" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Music</a>
+    <a href="?view=motion"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.6" y="4.4" width="14.8" height="11.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.4 7.6 13 10l-4.6 2.4Z" fill="currentColor"/></svg>Motion</a>
+  </nav>
+</div>
+
+<script src="./mockup.js"></script>
+</body>
+</html>

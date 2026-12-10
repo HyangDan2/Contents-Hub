@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HD²LAB Contents Hub — Phase 01 UI mockup
+   HD2Lab Contents Hub — Phase 01 UI mockup
    Tokens are the measured Web-HQ values (docs/BRAND_PROVENANCE.md §3),
    re-declared here exactly as web/src/styles/tokens.css will declare them.
    ========================================================================== */
@@ -7,8 +7,7 @@
 :root {
   color-scheme: light;
 
-  --sans: "Pretendard", system-ui, -apple-system, BlinkMacSystemFont, "Noto Sans CJK KR", "Noto Sans KR",
-    "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
 
   --bg: #fafafd;

@@ -1,0 +1,83 @@
+name: Build & Deploy Contents Hub
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: '22'
+
+jobs:
+  qualify:
+    name: Qualify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            web/package-lock.json
+
+      - name: 0 · Install pipeline
+        run: npm ci
+
+      - name: 0 · Install web
+        working-directory: web
+        run: npm ci
+
+      - name: 1 · Type check
+        working-directory: web
+        run: npm run typecheck
+
+      - name: 2 · Unit & schema tests
+        run: npm test
+
+      - name: 3 · Content validation
+        run: npm run validate:content
+
+      - name: 4 · Content index (public only)
+        run: node scripts/build-content-index.mjs --public-only
+
+      - name: 5 · Production build + artifact audit
+        run: |
+          cd web && npm run build
+          cd .. && node scripts/audit-public.mjs --strict
+
+      - name: 6 · Browser QA (1440/1920/390, light + dark)
+        run: |
+          npx playwright-core install --with-deps chromium
+          node scripts/qa-browser.mjs --audience public
+
+      - name: 7 · Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./web/dist
+
+  deploy:
+    name: Deploy
+    needs: qualify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

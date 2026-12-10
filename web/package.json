@@ -1,0 +1,29 @@
+{
+  "name": "hd2lab-contents-hub-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HD²LAB Contents Hub — Vite + React static app",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "build:internal": "tsc --noEmit && VITE_AUDIENCE=internal vite build --outDir dist-internal",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dompurify": "^3.2.7",
+    "marked": "^16.4.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.4",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.3.6"
+  }
+}

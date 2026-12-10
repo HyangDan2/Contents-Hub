@@ -1,0 +1,42 @@
+{
+  "name": "hd2lab-contents-hub",
+  "version": "0.1.0",
+  "date": "2026-12-10",
+  "wo": "WO-CONTENTS-HUB-01",
+  "commit": "cd0b4fc",
+  "stack": {
+    "build": "Vite 6",
+    "framework": "React 19",
+    "language": "TypeScript 5.9",
+    "validation": "JSON Schema 2020-12 + Zod 4",
+    "router": "HashRouter (base /Contents-Hub/)"
+  },
+  "counts": {
+    "total": 16,
+    "by_type": {
+      "music": 7,
+      "novel": 2,
+      "project": 5,
+      "story": 2
+    },
+    "by_status": {
+      "Published": 16
+    }
+  },
+  "projects": 5,
+  "gates": {
+    "validate:content": "pass",
+    "unit": "8/8",
+    "typecheck": "pass",
+    "build": "pass",
+    "e2e-public": "33/33",
+    "e2e-internal": "33/33",
+    "audit:public:strict": "pass"
+  },
+  "deployment": {
+    "status": "blocked",
+    "reason": "private repository + GitHub Free plan: Pages unavailable",
+    "target": "https://hyangdan2.github.io/Contents-Hub/"
+  },
+  "screenshots": "/workspace/downloads/contents-hub-phase02-04/"
+}

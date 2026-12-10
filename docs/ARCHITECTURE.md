@@ -235,3 +235,49 @@ Contents Hub의 `story` 문서는 `external.public_url`과 `external.episodes[]`
 | Q-4 | Private 전체 열람 경로 | 로컬 프리뷰 기본 / 서버 SSO 프리뷰는 선택 | Phase 04 서버 작업 승인 여부 |
 | Q-5 | 기존 콘텐츠 최초 등록 범위 | Stories 4작품 + SONA Firstflow 앨범을 1호 대상으로 제안 | Phase 02 초기 데이터 |
 | Q-6 | 공개 배포 시점 | Public ∧ Published 항목이 0건이면 빈 사이트 공개가 됨 | 배포 여부·시점 결정 |
+
+---
+
+## 13. Phase 02 구현 노트 (v0.1.0)
+
+Phase 01 계약을 그대로 구현하면서 실제 코드에서 확정한 세부입니다.
+
+### 13.1 데이터 로딩 경로
+
+| 대상 | 경로 | 비고 |
+| --- | --- | --- |
+| 공개 카탈로그 | `web/public/data/index.json` | `Public ∧ Published`만 |
+| 공개 상세 | `web/public/data/items/<id>.json` | 문서 + 해석된 관계 + 역링크 |
+| 카드 수치 | `web/public/data/summaries.json` | `catalog.schema.json`이 닫힌 스키마라 인덱스에 넣지 않고 분리 |
+| 내부 프리뷰 | `web/public/data/_private/{index,items,summaries}.json` | gitignore · 공개 빌드에서 삭제 |
+| 본문·자산 | `web/public/content/<repo path>` | 공개 항목이 참조하는 파일만 복사 |
+
+- 앱은 `import.meta.env.VITE_AUDIENCE`(또는 dev 모드)로 `data/`와 `data/_private/`를 고릅니다.
+  `dist`는 public, `dist-internal`은 internal이며 서로 대체하지 않습니다.
+
+### 13.2 공개 상세 문서의 참조 제거
+
+`index.json`에서 관계를 필터링하는 것만으로는 부족합니다. 상세 문서(`items/<id>.json`)가 원본 문서를
+그대로 담으면 `relations`·`project_id`·`world_id`·`leads`·`works`·`appears_in`·`cast`·`timeline[].work_id`에
+Private ID가 남습니다. 인덱서는 공개 산출 시 `sanitizeForPublic()`으로 이 필드를 정리하고,
+`audit-public.mjs` A-6이 아티팩트 전체에서 Private ID를 다시 검사합니다.
+
+### 13.3 생성물과 커밋
+
+- `catalog.json`과 `web/public/data/**`(공개분)는 커밋합니다(에이전트·앱이 즉시 읽는 스냅샷).
+- `web/public/content/**`(원본 자산 복사본)와 `_private/**`, `dist*`는 커밋하지 않습니다.
+  빌드 파이프라인이 매번 새로 만들기 때문에 저장소에 중복 자산을 두지 않습니다.
+
+### 13.4 테스트 구성
+
+| 계층 | 도구 | 범위 |
+| --- | --- | --- |
+| 계약·단위 | `node:test` + Ajv | 23문서 스키마, ID/slug 유일성, 참조·자산·sha256, 발행 게이트, 카탈로그 스키마 |
+| 브라우저 E2E | Playwright (Chromium) | 1440/1920/390 · 라이트/다크 · 내비·리더·검색·미디어·경계·오버플로·콘솔 |
+| 아티팩트 | `audit-public.mjs` | A-1~A-9 (strict) |
+
+### 13.5 배포 현황
+
+`HyangDan2/Contents-Hub`는 Private이고 현재 GitHub 플랜에서 Private 저장소 Pages를 제공하지 않습니다.
+워크플로(`.github/workflows/pages.yml`)는 8단계 게이트를 그대로 담아 커밋했고, 배포 경로 결정은
+`docs/DEPLOYMENT_GUIDE.md` §4에 정리했습니다.

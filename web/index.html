@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>HD2Lab | Contents Hub</title>
+<meta name="description" content="HD²LAB Contents Hub — 원작 소설·캐릭터 원화·세계관·웹툰·음악·영상과 제작 산출물을 관리하고 열람하는 창작 자산 플랫폼." />
+<meta name="theme-color" content="#FAFAFD" />
+<meta name="color-scheme" content="light dark" />
+<meta name="application-name" content="HD2Lab Contents Hub" />
+<meta name="author" content="HD2Lab" />
+
+<meta property="og:site_name" content="HD2Lab" />
+<meta property="og:title" content="HD2Lab | Contents Hub" />
+<meta property="og:description" content="원작 소설·캐릭터 원화·세계관·웹툰·음악·영상과 제작 산출물을 한곳에서. Beyond Dimensions." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://hyangdan2.github.io/Contents-Hub/" />
+<meta property="og:image" content="https://hyangdan2.github.io/Contents-Hub/assets/hd2lab/og-contents-hub.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="HD²LAB Contents Hub — Beyond Dimensions" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="HD2Lab | Contents Hub" />
+<meta name="twitter:description" content="원작 소설·캐릭터 원화·세계관·웹툰·음악·영상과 제작 산출물을 한곳에서." />
+<meta name="twitter:image" content="https://hyangdan2.github.io/Contents-Hub/assets/hd2lab/og-contents-hub.png" />
+
+<link rel="icon" type="image/svg+xml" href="/Contents-Hub/assets/hd2lab/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/Contents-Hub/assets/hd2lab/favicon-32x32.png" />
+<link rel="shortcut icon" href="/Contents-Hub/assets/hd2lab/favicon.ico" />
+
+<!-- theme before first paint, same contract as Web-HQ: localStorage['hd2-theme'] -->
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('hd2-theme');
+      document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+    } catch (error) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<noscript>HD²LAB Contents Hub는 브라우저에서 동작하는 정적 앱입니다. JavaScript를 켜 주세요.</noscript>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

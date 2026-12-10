@@ -1,0 +1,176 @@
+{
+  "audience": "internal",
+  "dist": "web/dist-internal",
+  "base": "http://127.0.0.1:8082/Contents-Hub/",
+  "generated_at": "2026-12-10T01:30:34.507Z",
+  "results": [
+    {
+      "name": "overview renders cards",
+      "ok": true,
+      "note": "17 cards"
+    },
+    {
+      "name": "1440 overview: no horizontal overflow",
+      "ok": true,
+      "note": "overflow 0px"
+    },
+    {
+      "name": "nav /novels",
+      "ok": true,
+      "note": "marker 1, overflow 0px"
+    },
+    {
+      "name": "nav /characters",
+      "ok": true,
+      "note": "marker 1, overflow 0px"
+    },
+    {
+      "name": "nav /worlds",
+      "ok": true,
+      "note": "marker 1, overflow 0px"
+    },
+    {
+      "name": "nav /stories",
+      "ok": true,
+      "note": "marker 1, overflow 0px"
+    },
+    {
+      "name": "nav /music",
+      "ok": true,
+      "note": "marker 1, overflow 0px"
+    },
+    {
+      "name": "nav /motion",
+      "ok": true,
+      "note": "marker 1, overflow 0px"
+    },
+    {
+      "name": "nav /production",
+      "ok": true,
+      "note": "marker 1, overflow 0px"
+    },
+    {
+      "name": "novel reader shows 3 panels",
+      "ok": true,
+      "note": "3 panes"
+    },
+    {
+      "name": "novel chapter text rendered",
+      "ok": true,
+      "note": "5130 chars"
+    },
+    {
+      "name": "chapter navigation moves to next chapter",
+      "ok": true,
+      "note": "제1화 권력의 공백"
+    },
+    {
+      "name": "reader font scale control",
+      "ok": true,
+      "note": "110%"
+    },
+    {
+      "name": "search filters the library",
+      "ok": true,
+      "note": "17 → 1"
+    },
+    {
+      "name": "empty search result shows empty state",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "story reader shows cuts",
+      "ok": true,
+      "note": "30 cut images"
+    },
+    {
+      "name": "music player has SONA source",
+      "ok": true,
+      "note": "https://hd2lab.duckdns.org/sona/api/v1/tracks/980fc483492e60"
+    },
+    {
+      "name": "lyrics rendered from LRC",
+      "ok": true,
+      "note": "27 lines"
+    },
+    {
+      "name": "1440 final: no horizontal overflow",
+      "ok": true,
+      "note": "overflow 0px"
+    },
+    {
+      "name": "dark theme applied from storage",
+      "ok": true,
+      "note": "dark"
+    },
+    {
+      "name": "theme toggle flips to light",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "1920 overview: no horizontal overflow",
+      "ok": true,
+      "note": "overflow 0px"
+    },
+    {
+      "name": "390 overview: no horizontal overflow",
+      "ok": true,
+      "note": "overflow 0px"
+    },
+    {
+      "name": "mobile bottom bar present, desktop nav hidden",
+      "ok": true,
+      "note": "5 tabs"
+    },
+    {
+      "name": "mobile drawer opens",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "mobile novel reader: single panel + back bar",
+      "ok": true,
+      "note": "overflow 0px, \"“공화국은 국민의 것이었다.\n\n적어도, 군인들이 그것을 구원하기 전까지는\""
+    },
+    {
+      "name": "mobile music view: no horizontal overflow",
+      "ok": true,
+      "note": "overflow 0px"
+    },
+    {
+      "name": "character workspace renders approved art",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "image viewer opens and closes with keyboard",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "world workspace renders summary",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "motion view explains the missing public URL",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "production dashboard lists private records",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "zero console errors",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "console_errors": [],
+  "pass": true,
+  "screenshots": "/workspace/downloads/contents-hub-phase02-04/internal"
+}

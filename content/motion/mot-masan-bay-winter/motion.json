@@ -1,0 +1,69 @@
+{
+  "id": "mot-masan-bay-winter",
+  "type": "motion",
+  "slug": "masan-bay-winter",
+  "title": "마산만 겨울 풍경",
+  "description": "LJÓMA로 렌더한 『마산만 겨울 풍경』 뮤직 비주얼라이저(1920×1080, 30fps, H.264/AAC). 렌더 산출물은 아직 공개 URL이 없어 비공개 상태로만 등록한다.",
+  "project_id": "prj-hd2lab-records",
+  "version": "1.0.0",
+  "status": "Approved",
+  "visibility": "Private",
+  "created_at": "2026-12-10T09:40:00+09:00",
+  "updated_at": "2026-12-10T09:40:00+09:00",
+  "cover": {
+    "path": "content/motion/mot-masan-bay-winter/assets/poster.webp",
+    "alt": "마산만 겨울 풍경 영상 포스터",
+    "width": 1280,
+    "height": 720
+  },
+  "assets": [
+    {
+      "asset_id": "poster",
+      "kind": "poster",
+      "path": "content/motion/mot-masan-bay-winter/assets/poster.webp",
+      "mime": "image/webp",
+      "width": 1280,
+      "height": 720,
+      "status": "approved",
+      "alt": "마산만 겨울 풍경 포스터",
+      "sha256": "272dae9236f12b270d951c26b313ccd1a2da5248f2591e9b62b00e3b02d33fd7",
+      "bytes": 59842
+    }
+  ],
+  "relations": [
+    {
+      "rel": "sound_of",
+      "target_id": "mus-masan-bay-winter",
+      "note": "이 음원의 비주얼라이저"
+    },
+    {
+      "rel": "related_to",
+      "target_id": "chr-hyangdani",
+      "note": "보컬 페르소나"
+    }
+  ],
+  "tags": [
+    "ljoma",
+    "visualizer",
+    "private-sample"
+  ],
+  "language": "ko",
+  "authors": [
+    {
+      "name": "HD2Lab",
+      "role": "producer"
+    }
+  ],
+  "fixture": false,
+  "duration_sec": 179.033,
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "video": {
+    "provider": "ljoma",
+    "project_ref": "PKPilot0021 / masan-bay-floating-frame"
+  },
+  "poster_asset_id": "poster"
+}

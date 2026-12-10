@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "audience": "public",
+  "generated_at": "2026-12-10T01:32:15+00:00",
+  "item": {
+    "id": "nvl-hyangdan-baksa",
+    "type": "novel",
+    "slug": "hyangdani-and-the-narrator",
+    "title": "향단이와 변사또",
+    "description": "향단이와 변사또의 이어질 수 없는 운명… 증기와 길드가 뒤섞인 도시에서 다시 만난 두 사람의 이야기. HD2 Stories 연재 웹소설.",
+    "project_id": "prj-hyangdan-baksa",
+    "version": "1.0.0",
+    "status": "Published",
+    "visibility": "Public",
+    "created_at": "2026-12-10T09:40:00+09:00",
+    "updated_at": "2026-12-10T09:40:00+09:00",
+    "cover": {
+      "path": "content/novels/nvl-hyangdan-baksa/assets/cover.webp",
+      "alt": "향단이와 변사또 표지",
+      "width": 1024,
+      "height": 1536
+    },
+    "assets": [
+      {
+        "asset_id": "cover",
+        "kind": "cover",
+        "path": "content/novels/nvl-hyangdan-baksa/assets/cover.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "향단이와 변사또 표지",
+        "sha256": "41ea99f1b37c5358c9e56decf76562c204bf730ea10804408b1236893d5b11cd",
+        "bytes": 304606
+      }
+    ],
+    "relations": [],
+    "tags": [
+      "fantasy",
+      "drama",
+      "original"
+    ],
+    "language": "ko",
+    "authors": [
+      {
+        "name": "HD2Lab",
+        "role": "author"
+      }
+    ],
+    "fixture": false,
+    "genre": [
+      "판타지",
+      "드라마"
+    ],
+    "reader": {
+      "mode": "prose",
+      "font_scale": 1
+    },
+    "serialization": {
+      "state": "ongoing"
+    },
+    "canon": {
+      "pov": "3인칭",
+      "canonical_version": "1.0.0"
+    },
+    "chapters": [
+      {
+        "number": 1,
+        "title": "증기가 걷힌 자리",
+        "path": "content/novels/nvl-hyangdan-baksa/chapters/001.md",
+        "status": "Published",
+        "published_url": "https://hd2lab.duckdns.org/stories/works/hd2-bsd/episodes/1/"
+      },
+      {
+        "number": 2,
+        "title": "괜찮다는 말",
+        "path": "content/novels/nvl-hyangdan-baksa/chapters/002.md",
+        "status": "Published",
+        "published_url": "https://hd2lab.duckdns.org/stories/works/hd2-bsd/episodes/2/"
+      },
+      {
+        "number": 3,
+        "title": "식탁 하나의 거리",
+        "path": "content/novels/nvl-hyangdan-baksa/chapters/003.md",
+        "status": "Published",
+        "published_url": "https://hd2lab.duckdns.org/stories/works/hd2-bsd/episodes/3/"
+      },
+      {
+        "number": 4,
+        "title": "그 이름을 아는 여자",
+        "path": "content/novels/nvl-hyangdan-baksa/chapters/004.md",
+        "status": "Published",
+        "published_url": "https://hd2lab.duckdns.org/stories/works/hd2-bsd/episodes/4/"
+      }
+    ]
+  },
+  "relations": [],
+  "backlinks": [],
+  "project": {
+    "id": "prj-hyangdan-baksa",
+    "title": "향단이와 변사또",
+    "kind": "series"
+  }
+}

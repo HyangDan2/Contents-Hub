@@ -1,0 +1,78 @@
+{
+  "id": "mus-firstflow-our-season",
+  "type": "music",
+  "slug": "our-season",
+  "title": "그 계절의 우리",
+  "description": "Firstflow · hyangdani · 2:33. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+  "project_id": "prj-hd2lab-records",
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-12-10T09:40:00+09:00",
+  "updated_at": "2026-12-10T09:40:00+09:00",
+  "cover": {
+    "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+    "alt": "Firstflow 앨범 커버",
+    "width": 1254,
+    "height": 1254
+  },
+  "assets": [
+    {
+      "asset_id": "cover",
+      "kind": "cover",
+      "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+      "mime": "image/png",
+      "width": 1254,
+      "height": 1254,
+      "status": "approved",
+      "alt": "Firstflow 앨범 커버",
+      "sha256": "e7186d393debfb34b9be507a85410e87cd2c25131c1a0d6e1b114e61e18e5ba5",
+      "bytes": 3659972
+    }
+  ],
+  "relations": [
+    {
+      "rel": "related_to",
+      "target_id": "chr-hyangdani",
+      "note": "보컬 페르소나"
+    }
+  ],
+  "tags": [
+    "music",
+    "sona",
+    "firstflow"
+  ],
+  "language": "ko",
+  "authors": [
+    {
+      "name": "hyangdani",
+      "role": "composer"
+    }
+  ],
+  "fixture": false,
+  "album": "Firstflow",
+  "album_id": "firstflow",
+  "track_number": 5,
+  "duration_sec": 153.173,
+  "lyrics": {
+    "lrc_path": "content/music/mus-firstflow-our-season/lyrics.lrc",
+    "language": "mixed"
+  },
+  "credits": [
+    {
+      "name": "hyangdani",
+      "role": "vocal"
+    }
+  ],
+  "tools": [],
+  "external": {
+    "provider": "sona",
+    "workspace_id": "a18acfda9788a5e3a03968e9",
+    "workspace_path": "/music/hyangdani-firstflow/",
+    "track_id": "980fc483492e604751def238",
+    "audio_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/980fc483492e604751def238/audio",
+    "player_url": "https://hd2lab.duckdns.org/sona/",
+    "cover_url": "https://hd2lab.duckdns.org/sona/api/v1/covers/a2672bd497e895ae2eb46727",
+    "lyrics_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/980fc483492e604751def238/lyrics"
+  }
+}

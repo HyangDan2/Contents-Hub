@@ -1,0 +1,72 @@
+{
+  "id": "mus-masan-bay-winter",
+  "type": "music",
+  "slug": "masan-bay-winter",
+  "title": "마산만 겨울 풍경",
+  "description": "Masan Gulf (Special Single) · Hyangdani · 2:58. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+  "project_id": "prj-hd2lab-records",
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-12-10T09:40:00+09:00",
+  "updated_at": "2026-12-10T09:40:00+09:00",
+  "cover": {
+    "path": "content/music/mus-masan-bay-winter/assets/cover.png",
+    "alt": "Masan Gulf (Special Single) 앨범 커버",
+    "width": 1254,
+    "height": 1254
+  },
+  "assets": [
+    {
+      "asset_id": "cover",
+      "kind": "cover",
+      "path": "content/music/mus-masan-bay-winter/assets/cover.png",
+      "mime": "image/png",
+      "width": 1254,
+      "height": 1254,
+      "status": "approved",
+      "alt": "Masan Gulf (Special Single) 앨범 커버",
+      "sha256": "bb12efe9dbdf3b47f366681f5dcaa91b6c2fbb5d7eca779be1f068a7e9d0b488",
+      "bytes": 3759817
+    }
+  ],
+  "relations": [],
+  "tags": [
+    "music",
+    "sona",
+    "masan-gulf"
+  ],
+  "language": "ko",
+  "authors": [
+    {
+      "name": "Hyangdani",
+      "role": "composer"
+    }
+  ],
+  "fixture": false,
+  "album": "Masan Gulf (Special Single)",
+  "album_id": "masan-gulf",
+  "track_number": 1,
+  "duration_sec": 178.997,
+  "lyrics": {
+    "lrc_path": "content/music/mus-masan-bay-winter/lyrics.lrc",
+    "language": "mixed"
+  },
+  "credits": [
+    {
+      "name": "Hyangdani",
+      "role": "vocal"
+    }
+  ],
+  "tools": [],
+  "external": {
+    "provider": "sona",
+    "workspace_id": "3f505d30aa986838dfdc46ee",
+    "workspace_path": "/music/special-single-masan-gulf/",
+    "track_id": "40d770cf93259b2c378c68b2",
+    "audio_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/40d770cf93259b2c378c68b2/audio",
+    "player_url": "https://hd2lab.duckdns.org/sona/",
+    "cover_url": "https://hd2lab.duckdns.org/sona/api/v1/covers/c3d988c4d666a37713c2accc",
+    "lyrics_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/40d770cf93259b2c378c68b2/lyrics"
+  }
+}

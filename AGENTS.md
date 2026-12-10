@@ -1,7 +1,7 @@
 # AGENTS.md — HD²LAB Contents Hub 작업 계약
 
 > 이 문서는 이 저장소에서 일하는 **AI 에이전트와 사람**이 같은 규칙을 따르게 하기 위한 계약입니다.
-> 워크오더 `WO-CONTENTS-HUB-01` §10. Phase 01 골격(v0.1) — Phase 02에서 절차 상세를 채웁니다.
+> 워크오더 `WO-CONTENTS-HUB-01` §10. v0.1.0 기준 (Phase 02 구현 완료 · Phase 03 QA PASS).
 
 ## 0. 3줄 요약
 
@@ -79,3 +79,50 @@
 - `production/` 문서를 공개 배포
 - 추정 수치·가짜 운영 데이터 생성
 - 승인 없이 `Published` 전이
+
+---
+
+## 8. 실행 파이프라인 (에이전트가 직접 돌리는 명령)
+
+```bash
+npm run validate:content                 # 스키마·ID·참조·자산·공개 조합 (C-1~C-8)
+npm test                                 # 단위·계약 테스트 (node:test, 8건)
+(cd web && npm run typecheck)            # TypeScript
+node scripts/build-content-index.mjs     # 공개 인덱스 + 내부 프리뷰(_private)
+npm run build                            # --public-only 인덱스 + vite build + audit --strict
+npm run build:internal                   # 내부 프리뷰(dist-internal)
+node scripts/qa-browser.mjs --audience public|internal
+node scripts/audit-public.mjs --strict
+```
+
+- 순서를 바꾸지 않습니다. 하나라도 실패하면 다음 단계로 가지 않습니다.
+- `npm run build`는 `--public-only`로 `web/public/data/`·`web/public/content/`를 **새로 씁니다**. 손으로 공개 인덱스를 편집하지 않습니다(생성물).
+
+## 9. 생성물 지도
+
+| 파일 | 생성 주체 | 커밋 |
+| --- | --- | --- |
+| `catalog.json` | `build-content-index.mjs` | ✅ (에이전트용 스냅샷) |
+| `web/public/data/index.json` · `items/*.json` · `summaries.json` | 인덱서 | ✅ (앱 데이터) |
+| `web/public/data/_private/**` | 인덱서 (내부 프리뷰 전용) | ⛔ gitignore |
+| `web/public/content/**` | 인덱서 (공개 항목 자산 복사본) | ⛔ gitignore |
+| `web/dist/**`, `web/dist-internal/**` | Vite | ⛔ gitignore |
+| `docs/qa/index-report.md` · `audit-<date>.md` · `e2e-<audience>.json` | 스크립트 | ✅ (QA 증빙) |
+
+## 10. 공개 경계 — 에이전트가 지켜야 할 것
+
+- 공개 판정은 **인덱서 한 곳**에서만: `Public ∧ Published ∧ fixture=false ∧ 모든 참조 유효`.
+- 공개 상세 문서에서는 Private 이웃의 **ID 자체를 지웁니다**(`sanitizeForPublic`): `relations`, `project_id`, `world_id`, `leads`, `works`, `appears_in`, `cast`, `timeline[].work_id`.
+- `production/` 문서는 항상 `Private`입니다(검증기가 강제). 공개 빌드에 경로 문자열도 남기지 않습니다.
+- 외부 URL은 https만, 서명·토큰 파라미터 금지(P-4).
+- 렌더링 실패·데이터 없음은 빈 상태로 표시합니다. 수치를 추정해 채우지 않습니다.
+- QA 결과는 실행 로그 그대로 보고하고, 확인하지 못한 항목은 `UNVERIFIED`로 남깁니다.
+
+## 11. 앱 데이터 계약 (web/)
+
+| 파일 | 내용 |
+| --- | --- |
+| `web/src/domain/schema.ts` | Zod 미러(인덱스·상세). 계약 위반 시 "Data contract 오류" 화면 |
+| `web/src/domain/data.ts` | `data/`(공개) 또는 `data/_private/`(내부) 로더, 자산 URL 해석 |
+| `web/src/domain/format.ts` | 라벨·기간·LRC 파서·필터/정렬 (순수 함수) |
+| `web/src/workspaces/*` | Overview/Library, Novel(3-panel), Character, World, Story, Music, Motion, Production |

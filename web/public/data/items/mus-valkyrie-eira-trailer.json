@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "audience": "public",
+  "generated_at": "2026-12-10T01:32:15+00:00",
+  "item": {
+    "id": "mus-valkyrie-eira-trailer",
+    "type": "music",
+    "slug": "valkyrie-eira-trailer",
+    "title": "VALKYRIE EIRA Trailer Theme",
+    "description": "VALKYRIE EIRA: SKYBREAK · Hyangdani · 2:52. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+    "project_id": "prj-hd2lab-records",
+    "version": "1.0.0",
+    "status": "Published",
+    "visibility": "Public",
+    "created_at": "2026-12-10T09:40:00+09:00",
+    "updated_at": "2026-12-10T09:40:00+09:00",
+    "cover": null,
+    "assets": [],
+    "relations": [
+      {
+        "rel": "related_to",
+        "target_id": "sty-valkyrie",
+        "note": "같은 IP의 웹툰"
+      }
+    ],
+    "tags": [
+      "music",
+      "sona",
+      "valkyrie-eira-skybreak"
+    ],
+    "language": "ko",
+    "authors": [
+      {
+        "name": "Hyangdani",
+        "role": "composer"
+      }
+    ],
+    "fixture": false,
+    "album": "VALKYRIE EIRA: SKYBREAK",
+    "album_id": "valkyrie-eira-skybreak",
+    "track_number": 1,
+    "duration_sec": 172.245,
+    "credits": [
+      {
+        "name": "Hyangdani",
+        "role": "vocal"
+      }
+    ],
+    "tools": [],
+    "external": {
+      "provider": "sona",
+      "workspace_id": "24baa7a731ce04b431af93d9",
+      "workspace_path": "/music/samples/",
+      "track_id": "76bdca0df41270cc91511af2",
+      "audio_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/76bdca0df41270cc91511af2/audio",
+      "player_url": "https://hd2lab.duckdns.org/sona/"
+    }
+  },
+  "relations": [
+    {
+      "rel": "related_to",
+      "target_id": "sty-valkyrie",
+      "title": "Valkyrie ~ Ashen Gate ~",
+      "type": "story",
+      "status": "Published",
+      "cover": {
+        "path": "content/stories/sty-valkyrie/assets/cover.webp",
+        "alt": "Valkyrie ~ Ashen Gate ~ 표지",
+        "width": 1200,
+        "height": 675
+      },
+      "note": "같은 IP의 웹툰"
+    }
+  ],
+  "backlinks": [],
+  "project": {
+    "id": "prj-hd2lab-records",
+    "title": "HD2Lab Records",
+    "kind": "anthology"
+  }
+}

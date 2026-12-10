@@ -1,11 +1,12 @@
-# Contents Hub — GitHub Pages 배포 예시
+# Contents Hub — GitHub Pages 배포 워크플로 (`.github/workflows/pages.yml` 로 옮겨 등록)
 #
-# 왜 여기에 두는가: Pickle GitHub App에 workflows 권한이 없어 .github/workflows/ 푸시가
-# 403이 됩니다(PKPilot0021 전례). PO가 웹에서 이 파일을 .github/workflows/pages.yml로
-# 올리거나, App 권한에 workflows를 추가한 뒤 옮깁니다.
+# 왜 여기 두는가: Pickle GitHub App에 `workflows` 권한이 없어 .github/workflows/ 푸시가
+# 거부됩니다(실측 2026-12-10: "refusing to allow a GitHub App to create or update workflow
+# `.github/workflows/pages.yml` without `workflows` permission"). 저장소 웹 UI에서 이 파일을
+# `.github/workflows/pages.yml`로 추가하거나, App 권한에 workflows를 추가한 뒤 옮깁니다.
 #
-# 게이트 순서 (WO §13·§14): install → typecheck → unit → validate:content →
-#   build → E2E → audit:public → deploy. 하나라도 실패하면 배포하지 않습니다.
+# 게이트 순서(WO-CONTENTS-HUB-01 §13·§14): install → typecheck → unit → validate:content →
+#   index → build → audit:public → E2E → deploy. 하나라도 실패하면 배포하지 않습니다.
 
 name: Build & Deploy Contents Hub
 
@@ -40,38 +41,42 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
-          cache-dependency-path: web/package-lock.json
+          cache-dependency-path: |
+            package-lock.json
+            web/package-lock.json
 
-      - name: 1 · Install
+      - name: 0 · Install pipeline
+        run: npm ci
+
+      - name: 0 · Install web
         working-directory: web
         run: npm ci
 
-      - name: 2 · Type check
+      - name: 1 · Type check
         working-directory: web
         run: npm run typecheck
 
-      - name: 3 · Unit tests
-        working-directory: web
-        run: npm run test
+      - name: 2 · Unit & schema tests
+        run: npm test
 
-      - name: 4 · Content validation
-        run: node scripts/validate-content.mjs
+      - name: 3 · Content validation
+        run: npm run validate:content
 
-      - name: 5 · Content index + build
-        run: node scripts/build-content-index.mjs
-      - working-directory: web
-        run: npm run build
+      - name: 4 · Content index (public only)
+        run: node scripts/build-content-index.mjs --public-only
 
-      - name: 6 · Browser QA (1920/1366/768/390, light+dark)
+      - name: 5 · Production build + artifact audit
         run: |
-          npm i --no-save playwright-core@1.64.0
+          cd web && npm run build
+          cd .. && node scripts/audit-public.mjs --strict
+
+      - name: 6 · Browser QA (1440/1920/390, light + dark)
+        run: |
           npx playwright-core install --with-deps chromium
-          node scripts/qa-browser.mjs
+          node scripts/qa-browser.mjs --audience public
 
-      - name: 7 · Public artifact audit
-        run: node scripts/audit-public.mjs --strict
-
-      - uses: actions/upload-pages-artifact@v3
+      - name: 7 · Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: ./web/dist
 

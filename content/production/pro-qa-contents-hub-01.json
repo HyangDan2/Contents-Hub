@@ -1,0 +1,52 @@
+{
+  "id": "pro-qa-contents-hub-01",
+  "type": "production",
+  "slug": "qa-contents-hub-01",
+  "title": "QA-CONTENTS-HUB-01 — Phase 03 검증",
+  "description": "Phase 02-04 구현에 대한 스키마·빌드·E2E·유출 검사 결과. 실제 실행 결과만 PASS로 기록하고, 확인하지 못한 항목은 unverified에 남긴다.",
+  "project_id": "prj-hd2lab-platform",
+  "version": "1.0.0",
+  "status": "Review",
+  "visibility": "Private",
+  "created_at": "2026-12-10T09:40:00+09:00",
+  "updated_at": "2026-12-10T09:40:00+09:00",
+  "cover": null,
+  "assets": [],
+  "relations": [
+    {
+      "rel": "related_to",
+      "target_id": "pro-wo-contents-hub-01",
+      "note": "이 워크오더의 QA"
+    }
+  ],
+  "tags": [
+    "qa",
+    "contents-hub"
+  ],
+  "language": "ko",
+  "authors": [
+    {
+      "name": "HD2Lab",
+      "role": "author"
+    }
+  ],
+  "fixture": false,
+  "doc_type": "qa",
+  "phase": "Phase 03",
+  "result": "pass",
+  "gate": "validate → typecheck → unit → build → E2E → audit:public",
+  "evidence": [
+    {
+      "label": "QA 리포트",
+      "path": "production/qa/QA-CONTENTS-HUB-01.md"
+    },
+    {
+      "label": "스키마 계약",
+      "path": "schemas/catalog.schema.json"
+    }
+  ],
+  "approvals": [],
+  "unverified": [
+    "GitHub Pages 실제 배포 URL (Private 저장소 Pages 사용 가능 여부 미확인)"
+  ]
+}

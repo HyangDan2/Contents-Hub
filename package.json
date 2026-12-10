@@ -1,0 +1,28 @@
+{
+  "name": "hd2lab-contents-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HD²LAB Contents Hub — creative asset management platform (static SPA + content pipeline)",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate:content": "node scripts/validate-content.mjs",
+    "build:index": "node scripts/build-content-index.mjs",
+    "audit:public": "node scripts/audit-public.mjs --strict",
+    "dev": "node scripts/build-content-index.mjs && npm --prefix web run dev",
+    "build": "node scripts/build-content-index.mjs --public-only && npm --prefix web run build && node scripts/audit-public.mjs --strict",
+    "build:internal": "node scripts/build-content-index.mjs && npm --prefix web run build:internal",
+    "preview": "node scripts/serve-dist.mjs --dir web/dist",
+    "preview:internal": "node scripts/serve-dist.mjs --dir web/dist-internal",
+    "test": "node --test tests/unit/*.test.mjs",
+    "qa:browser": "node scripts/qa-browser.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "playwright-core": "^1.65.2"
+  }
+}

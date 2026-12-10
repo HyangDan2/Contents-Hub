@@ -1,0 +1,137 @@
+{
+  "id": "nvl-7th-republic",
+  "type": "novel",
+  "slug": "the-7th-republic",
+  "title": "제7성간공화국",
+  "description": "20년간 은하를 지배하던 종신 총통이 암살당하고, 공화국은 거대한 권력의 공백에 빠진다. 혼란 속에서 비밀 장교 조직 ‘일식회’의 수장 카가미 아키라가 움직이기 시작한다. 충성과 배신, 음모와 무력이 뒤엉킨 수도성. 공화국의 운명을 결정할 단 하룻밤의 군사정변이 시작된다.",
+  "project_id": "prj-7th-republic",
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-12-10T09:40:00+09:00",
+  "updated_at": "2026-12-10T09:40:00+09:00",
+  "cover": {
+    "path": "content/novels/nvl-7th-republic/assets/cover.webp",
+    "alt": "제7성간공화국 표지",
+    "width": 1199,
+    "height": 1312
+  },
+  "assets": [
+    {
+      "asset_id": "cover",
+      "kind": "cover",
+      "path": "content/novels/nvl-7th-republic/assets/cover.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "제7성간공화국 표지",
+      "sha256": "392d275abc9de4b841e46b41591bb33a6195ff1caba402c2db0e121c9a4431e3",
+      "bytes": 246346
+    },
+    {
+      "asset_id": "ep01-page-1",
+      "kind": "other",
+      "path": "content/novels/nvl-7th-republic/assets/ep01-1.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "1화 삽화",
+      "sha256": "d57737f100fbe5fe3b358dd24015a6695c3100fc06bc4c63720f7e6660f29d0d",
+      "bytes": 266162
+    },
+    {
+      "asset_id": "ep02-page-1",
+      "kind": "other",
+      "path": "content/novels/nvl-7th-republic/assets/ep02-1.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "2화 삽화",
+      "sha256": "dc2421e23fb58c864347e6af7c8619883be7b9bdd701cf72cb6454a74fccd744",
+      "bytes": 196514
+    },
+    {
+      "asset_id": "ep03-page-1",
+      "kind": "other",
+      "path": "content/novels/nvl-7th-republic/assets/ep03-1.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "3화 삽화",
+      "sha256": "e0b593081e71a62cb123e29b7a2513a65d3d5bbeda9812490433d20380982c14",
+      "bytes": 281442
+    },
+    {
+      "asset_id": "ep04-page-1",
+      "kind": "other",
+      "path": "content/novels/nvl-7th-republic/assets/ep04-1.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "4화 삽화",
+      "sha256": "03a8a57d0b2c5268237869d800ba051cb19e7e511f961df44c2a5b18395e6970",
+      "bytes": 257528
+    }
+  ],
+  "relations": [
+    {
+      "rel": "set_in",
+      "target_id": "wld-entaverse"
+    }
+  ],
+  "tags": [
+    "sf",
+    "political",
+    "military",
+    "original"
+  ],
+  "language": "ko",
+  "authors": [
+    {
+      "name": "HD2Lab",
+      "role": "author"
+    }
+  ],
+  "fixture": false,
+  "genre": [
+    "SF",
+    "정치",
+    "군사"
+  ],
+  "reader": {
+    "mode": "prose",
+    "font_scale": 1
+  },
+  "serialization": {
+    "state": "ongoing"
+  },
+  "canon": {
+    "pov": "3인칭",
+    "canonical_version": "1.0.0"
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "프롤로그 - 공화국의 탄생",
+      "path": "content/novels/nvl-7th-republic/chapters/001.md",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/the-7th-republic/episodes/1/"
+    },
+    {
+      "number": 2,
+      "title": "제1화 권력의 공백",
+      "path": "content/novels/nvl-7th-republic/chapters/002.md",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/the-7th-republic/episodes/2/"
+    },
+    {
+      "number": 3,
+      "title": "제2화 제0호 벙커의 밤",
+      "path": "content/novels/nvl-7th-republic/chapters/003.md",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/the-7th-republic/episodes/3/"
+    },
+    {
+      "number": 4,
+      "title": "제3화 국가비상군령",
+      "path": "content/novels/nvl-7th-republic/chapters/004.md",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/the-7th-republic/episodes/4/"
+    }
+  ]
+}

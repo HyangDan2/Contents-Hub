@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "audience": "public",
+  "generated_at": "2026-12-10T01:32:15+00:00",
+  "item": {
+    "id": "prj-7th-republic",
+    "type": "project",
+    "slug": "seventh-interstellar-republic",
+    "title": "제7성간공화국",
+    "description": "20년간 은하를 지배하던 종신 총통이 암살당하고, 공화국은 거대한 권력의 공백에 빠진다. 하룻밤의 군사정변을 다루는 SF 원작 소설 프로젝트.",
+    "project_id": null,
+    "version": "1.0.0",
+    "status": "Published",
+    "visibility": "Public",
+    "created_at": "2026-12-10T09:40:00+09:00",
+    "updated_at": "2026-12-10T09:40:00+09:00",
+    "cover": {
+      "path": "content/novels/nvl-7th-republic/assets/cover.webp",
+      "alt": "제7성간공화국 표지",
+      "width": 1199,
+      "height": 1312
+    },
+    "assets": [],
+    "relations": [],
+    "tags": [
+      "sf",
+      "political",
+      "original"
+    ],
+    "language": "ko",
+    "authors": [
+      {
+        "name": "HD2Lab",
+        "role": "author"
+      }
+    ],
+    "fixture": false,
+    "kind": "series",
+    "synopsis": "20년간 은하를 지배하던 종신 총통이 암살당하고, 공화국은 거대한 권력의 공백에 빠진다. 혼란 속에서 비밀 장교 조직 ‘일식회’의 수장 카가미 아키라가 움직이기 시작한다. 충성과 배신, 음모와 무력이 뒤엉킨 수도성. 공화국의 운명을 결정할 단 하룻밤의 군사정변이 시작된다.",
+    "works": [
+      {
+        "work_id": "nvl-7th-republic",
+        "role": "original",
+        "note": "원작 웹소설"
+      }
+    ],
+    "leads": [],
+    "roadmap": [
+      {
+        "phase": "1부",
+        "status": "active",
+        "note": "2026-12-10 기준 4화 공개"
+      }
+    ]
+  },
+  "relations": [],
+  "backlinks": [],
+  "project": null
+}

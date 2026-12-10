@@ -1,0 +1,56 @@
+{
+  "mus-firstflow-morning-light": {
+    "duration_sec": 165.056,
+    "album": "Firstflow",
+    "track_number": 1
+  },
+  "mus-firstflow-off-script": {
+    "duration_sec": 180.309,
+    "album": "Firstflow",
+    "track_number": 2
+  },
+  "mus-firstflow-oh-my": {
+    "duration_sec": 182.4,
+    "album": "Firstflow",
+    "track_number": 3
+  },
+  "mus-firstflow-our-season": {
+    "duration_sec": 153.173,
+    "album": "Firstflow",
+    "track_number": 5
+  },
+  "mus-firstflow-pink-steps": {
+    "duration_sec": 179.211,
+    "album": "Firstflow",
+    "track_number": 4
+  },
+  "mus-masan-bay-winter": {
+    "duration_sec": 178.997,
+    "album": "Masan Gulf (Special Single)",
+    "track_number": 1
+  },
+  "mus-valkyrie-eira-trailer": {
+    "duration_sec": 172.245,
+    "album": "VALKYRIE EIRA: SKYBREAK",
+    "track_number": 1
+  },
+  "nvl-7th-republic": {
+    "chapters": 4
+  },
+  "nvl-hyangdan-baksa": {
+    "chapters": 4
+  },
+  "prj-7th-republic": {},
+  "prj-entaverse": {},
+  "prj-hd2lab-records": {},
+  "prj-hyangdan-baksa": {},
+  "prj-valkyrie": {},
+  "sty-entaverse": {
+    "episodes": 9,
+    "format": "webtoon"
+  },
+  "sty-valkyrie": {
+    "episodes": 1,
+    "format": "webtoon"
+  }
+}

@@ -23,3 +23,6 @@ private-notes/
 # OS
 .DS_Store
 Thumbs.db
+
+# generated content copies (rebuilt from content/ by scripts/build-content-index.mjs)
+web/public/content/

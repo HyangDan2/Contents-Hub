@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "audience": "public",
+  "generated_at": "2026-12-10T01:32:15+00:00",
+  "item": {
+    "id": "sty-valkyrie",
+    "type": "story",
+    "slug": "valkyrie-ashen-gate",
+    "title": "Valkyrie ~ Ashen Gate ~",
+    "description": "동명의 게임을 원작으로 한 웹툰. HD2 Stories 연재작.",
+    "project_id": "prj-valkyrie",
+    "version": "1.0.0",
+    "status": "Published",
+    "visibility": "Public",
+    "created_at": "2026-12-10T09:40:00+09:00",
+    "updated_at": "2026-12-10T09:40:00+09:00",
+    "cover": {
+      "path": "content/stories/sty-valkyrie/assets/cover.webp",
+      "alt": "Valkyrie ~ Ashen Gate ~ 표지",
+      "width": 1200,
+      "height": 675
+    },
+    "assets": [
+      {
+        "asset_id": "cover",
+        "kind": "cover",
+        "path": "content/stories/sty-valkyrie/assets/cover.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "Valkyrie ~ Ashen Gate ~ 표지",
+        "sha256": "8a30c5620039e4de2b0c4468e437e73305a0e6c82683ffdc8a211bfbf5515507",
+        "bytes": 253926
+      },
+      {
+        "asset_id": "ep01-cut-01",
+        "kind": "cut",
+        "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/c94a3b92-5120-464f-ab13-686d8679283f-page-1440.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "1화 컷 1"
+      },
+      {
+        "asset_id": "ep01-cut-02",
+        "kind": "cut",
+        "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/ef62e45b-2fe4-4fee-8e08-e4beff799723-page-1440.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "1화 컷 2"
+      },
+      {
+        "asset_id": "ep01-cut-03",
+        "kind": "cut",
+        "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/0cc2a50c-6abe-4021-8690-a5745d0a95fc-page-1440.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "1화 컷 3"
+      },
+      {
+        "asset_id": "ep01-cut-04",
+        "kind": "cut",
+        "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/daf63950-94bf-4211-bbef-a31749a8655c-page-1440.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "1화 컷 4"
+      },
+      {
+        "asset_id": "ep01-cut-05",
+        "kind": "cut",
+        "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/530f16e0-95db-4436-a017-02268945aa57-page-1440.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "1화 컷 5"
+      },
+      {
+        "asset_id": "ep01-cut-06",
+        "kind": "cut",
+        "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/8a0a0c88-0e2a-47a2-9e22-60d518405753-page-1440.webp",
+        "mime": "image/webp",
+        "status": "approved",
+        "alt": "1화 컷 6"
+      }
+    ],
+    "relations": [],
+    "tags": [
+      "webtoon",
+      "ongoing"
+    ],
+    "language": "ko",
+    "authors": [
+      {
+        "name": "HD2Lab",
+        "role": "artist"
+      }
+    ],
+    "fixture": false,
+    "format": "webtoon",
+    "production_spec": {
+      "width": 1080,
+      "height": 1920,
+      "safe_top": 0.1,
+      "safe_bottom": 0.12,
+      "cut_min_height": 1920,
+      "speech_bubble_rule": "화자별 모양·꼬리 방향 구분, 한 컷 3개 이하"
+    },
+    "episodes": [
+      {
+        "number": 1,
+        "title": "Ashen Gate",
+        "status": "Published",
+        "published_url": "https://hd2lab.duckdns.org/stories/works/valkyrie-ashen-gate/episodes/1/",
+        "published_at": "2026-10-27T00:00:00+09:00",
+        "cuts": [
+          "ep01-cut-01",
+          "ep01-cut-02",
+          "ep01-cut-03",
+          "ep01-cut-04",
+          "ep01-cut-05",
+          "ep01-cut-06"
+        ],
+        "cut_count": 6
+      }
+    ],
+    "external": {
+      "provider": "hd2-stories",
+      "work_slug": "valkyrie-ashen-gate",
+      "work_url": "https://hd2lab.duckdns.org/stories/works/valkyrie-ashen-gate/",
+      "status": "ongoing"
+    },
+    "publishing_cadence": "비정기 연재"
+  },
+  "relations": [],
+  "backlinks": [
+    {
+      "rel": "related_to",
+      "source_id": "mus-valkyrie-eira-trailer",
+      "title": "VALKYRIE EIRA Trailer Theme",
+      "type": "music",
+      "status": "Published"
+    }
+  ],
+  "project": {
+    "id": "prj-valkyrie",
+    "title": "Valkyrie ~ Ashen Gate ~",
+    "kind": "single"
+  }
+}

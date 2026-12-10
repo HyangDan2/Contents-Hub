@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-10T01:32:15+00:00",
+  "audience": "public",
+  "source": {
+    "repo": "HyangDan2/Contents-Hub",
+    "branch": "main",
+    "commit": "cd0b4fc",
+    "generator": "build-content-index/1"
+  },
+  "counts": {
+    "total": 16,
+    "by_type": {
+      "music": 7,
+      "novel": 2,
+      "project": 5,
+      "story": 2
+    },
+    "by_status": {
+      "Published": 16
+    }
+  },
+  "items": [
+    {
+      "id": "mus-firstflow-our-season",
+      "type": "music",
+      "slug": "our-season",
+      "title": "그 계절의 우리",
+      "description": "Firstflow · hyangdani · 2:33. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+      "project_id": "prj-hd2lab-records",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+        "alt": "Firstflow 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "tags": [
+        "music",
+        "sona",
+        "firstflow"
+      ],
+      "detail": "data/items/mus-firstflow-our-season.json"
+    },
+    {
+      "id": "mus-firstflow-off-script",
+      "type": "music",
+      "slug": "off-script",
+      "title": "대본대로 안 돼",
+      "description": "Firstflow · Hyangdani · 3:00. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+      "project_id": "prj-hd2lab-records",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+        "alt": "Firstflow 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "tags": [
+        "music",
+        "sona",
+        "firstflow"
+      ],
+      "detail": "data/items/mus-firstflow-off-script.json"
+    },
+    {
+      "id": "mus-masan-bay-winter",
+      "type": "music",
+      "slug": "masan-bay-winter",
+      "title": "마산만 겨울 풍경",
+      "description": "Masan Gulf (Special Single) · Hyangdani · 2:58. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+      "project_id": "prj-hd2lab-records",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/music/mus-masan-bay-winter/assets/cover.png",
+        "alt": "Masan Gulf (Special Single) 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "tags": [
+        "music",
+        "sona",
+        "masan-gulf"
+      ],
+      "detail": "data/items/mus-masan-bay-winter.json"
+    },
+    {
+      "id": "mus-firstflow-pink-steps",
+      "type": "music",
+      "slug": "pink-steps",
+      "title": "분홍빛 걸음",
+      "description": "Firstflow · Hyangdani · 2:59. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+      "project_id": "prj-hd2lab-records",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+        "alt": "Firstflow 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "tags": [
+        "music",
+        "sona",
+        "firstflow"
+      ],
+      "detail": "data/items/mus-firstflow-pink-steps.json"
+    },
+    {
+      "id": "mus-firstflow-oh-my",
+      "type": "music",
+      "slug": "oh-my",
+      "title": "어머 어쩌지",
+      "description": "Firstflow · Hyangdani · 3:02. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+      "project_id": "prj-hd2lab-records",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+        "alt": "Firstflow 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "tags": [
+        "music",
+        "sona",
+        "firstflow"
+      ],
+      "detail": "data/items/mus-firstflow-oh-my.json"
+    },
+    {
+      "id": "mus-firstflow-morning-light",
+      "type": "music",
+      "slug": "morning-light",
+      "title": "Morning Light",
+      "description": "Firstflow · Hyangdani · 2:45. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+      "project_id": "prj-hd2lab-records",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+        "alt": "Firstflow 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "tags": [
+        "music",
+        "sona",
+        "firstflow"
+      ],
+      "detail": "data/items/mus-firstflow-morning-light.json"
+    },
+    {
+      "id": "mus-valkyrie-eira-trailer",
+      "type": "music",
+      "slug": "valkyrie-eira-trailer",
+      "title": "VALKYRIE EIRA Trailer Theme",
+      "description": "VALKYRIE EIRA: SKYBREAK · Hyangdani · 2:52. 음원과 커버는 SONA가 정본이며 이 기록은 제작 메타데이터만 담는다.",
+      "project_id": "prj-hd2lab-records",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": null,
+      "tags": [
+        "music",
+        "sona",
+        "valkyrie-eira-skybreak"
+      ],
+      "detail": "data/items/mus-valkyrie-eira-trailer.json"
+    },
+    {
+      "id": "nvl-7th-republic",
+      "type": "novel",
+      "slug": "the-7th-republic",
+      "title": "제7성간공화국",
+      "description": "20년간 은하를 지배하던 종신 총통이 암살당하고, 공화국은 거대한 권력의 공백에 빠진다. 혼란 속에서 비밀 장교 조직 ‘일식회’의 수장 카가미 아키라가 움직이기 시작한다. 충성과 배신, 음모와 무력이 뒤엉킨 수도성. 공화국의 운명을 결정할 단 하룻밤의 군사정변이 시작된다.",
+      "project_id": "prj-7th-republic",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/novels/nvl-7th-republic/assets/cover.webp",
+        "alt": "제7성간공화국 표지",
+        "width": 1199,
+        "height": 1312
+      },
+      "tags": [
+        "sf",
+        "political",
+        "military",
+        "original"
+      ],
+      "detail": "data/items/nvl-7th-republic.json"
+    },
+    {
+      "id": "nvl-hyangdan-baksa",
+      "type": "novel",
+      "slug": "hyangdani-and-the-narrator",
+      "title": "향단이와 변사또",
+      "description": "향단이와 변사또의 이어질 수 없는 운명… 증기와 길드가 뒤섞인 도시에서 다시 만난 두 사람의 이야기. HD2 Stories 연재 웹소설.",
+      "project_id": "prj-hyangdan-baksa",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/novels/nvl-hyangdan-baksa/assets/cover.webp",
+        "alt": "향단이와 변사또 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "tags": [
+        "fantasy",
+        "drama",
+        "original"
+      ],
+      "detail": "data/items/nvl-hyangdan-baksa.json"
+    },
+    {
+      "id": "prj-entaverse",
+      "type": "project",
+      "slug": "entaverse",
+      "title": "놀러와요 엔타버스",
+      "description": "엔타버스라는 가상 공간에서 벌어지는 늙크크들의 일상 이야기. HD2 Stories 연재 웹툰을 원작으로 하는 프로젝트.",
+      "project_id": null,
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/stories/sty-entaverse/assets/cover.webp",
+        "alt": "놀러와요 엔타버스 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "tags": [
+        "webtoon",
+        "comedy",
+        "original"
+      ],
+      "detail": "data/items/prj-entaverse.json"
+    },
+    {
+      "id": "prj-7th-republic",
+      "type": "project",
+      "slug": "seventh-interstellar-republic",
+      "title": "제7성간공화국",
+      "description": "20년간 은하를 지배하던 종신 총통이 암살당하고, 공화국은 거대한 권력의 공백에 빠진다. 하룻밤의 군사정변을 다루는 SF 원작 소설 프로젝트.",
+      "project_id": null,
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/novels/nvl-7th-republic/assets/cover.webp",
+        "alt": "제7성간공화국 표지",
+        "width": 1199,
+        "height": 1312
+      },
+      "tags": [
+        "sf",
+        "political",
+        "original"
+      ],
+      "detail": "data/items/prj-7th-republic.json"
+    },
+    {
+      "id": "prj-hyangdan-baksa",
+      "type": "project",
+      "slug": "hyangdani-and-the-narrator",
+      "title": "향단이와 변사또",
+      "description": "향단이와 변사또의 이어질 수 없는 운명… 판타지 드라마 원작 소설 프로젝트.",
+      "project_id": null,
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/novels/nvl-hyangdan-baksa/assets/cover.webp",
+        "alt": "향단이와 변사또 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "tags": [
+        "fantasy",
+        "drama",
+        "original"
+      ],
+      "detail": "data/items/prj-hyangdan-baksa.json"
+    },
+    {
+      "id": "prj-hd2lab-records",
+      "type": "project",
+      "slug": "hd2lab-records",
+      "title": "HD2Lab Records",
+      "description": "Hyangdani 명의로 공개된 HD2Lab 음악 작업의 묶음. 음원과 커버·가사는 SONA가 정본이며, 여기서는 제작 기록만 관리한다.",
+      "project_id": null,
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+        "alt": "Firstflow 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "tags": [
+        "music",
+        "label"
+      ],
+      "detail": "data/items/prj-hd2lab-records.json"
+    },
+    {
+      "id": "prj-valkyrie",
+      "type": "project",
+      "slug": "valkyrie-ashen-gate",
+      "title": "Valkyrie ~ Ashen Gate ~",
+      "description": "동명의 게임을 원작으로 한 웹툰. HD2 Stories 연재작이며 원작 게임은 이 저장소 밖에 있습니다.",
+      "project_id": null,
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/stories/sty-valkyrie/assets/cover.webp",
+        "alt": "Valkyrie Ashen Gate 표지",
+        "width": 1200,
+        "height": 675
+      },
+      "tags": [
+        "fantasy",
+        "drama",
+        "webtoon"
+      ],
+      "detail": "data/items/prj-valkyrie.json"
+    },
+    {
+      "id": "sty-entaverse",
+      "type": "story",
+      "slug": "welcome-to-entaverse",
+      "title": "놀러와요 엔타버스",
+      "description": "엔타버스라는 가상 공간에서 벌어지는 늙크크들의 일상 이야기. HD2 Stories 연재 웹툰.",
+      "project_id": "prj-entaverse",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/stories/sty-entaverse/assets/cover.webp",
+        "alt": "놀러와요 엔타버스 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "tags": [
+        "webtoon",
+        "ongoing"
+      ],
+      "detail": "data/items/sty-entaverse.json"
+    },
+    {
+      "id": "sty-valkyrie",
+      "type": "story",
+      "slug": "valkyrie-ashen-gate",
+      "title": "Valkyrie ~ Ashen Gate ~",
+      "description": "동명의 게임을 원작으로 한 웹툰. HD2 Stories 연재작.",
+      "project_id": "prj-valkyrie",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T09:40:00+09:00",
+      "cover": {
+        "path": "content/stories/sty-valkyrie/assets/cover.webp",
+        "alt": "Valkyrie ~ Ashen Gate ~ 표지",
+        "width": 1200,
+        "height": 675
+      },
+      "tags": [
+        "webtoon",
+        "ongoing"
+      ],
+      "detail": "data/items/sty-valkyrie.json"
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj-entaverse",
+      "title": "놀러와요 엔타버스",
+      "kind": "series",
+      "counts": {
+        "story": 1
+      },
+      "works": [
+        {
+          "id": "sty-entaverse",
+          "type": "story",
+          "title": "놀러와요 엔타버스",
+          "role": "original"
+        }
+      ]
+    },
+    {
+      "id": "prj-7th-republic",
+      "title": "제7성간공화국",
+      "kind": "series",
+      "counts": {
+        "novel": 1
+      },
+      "works": [
+        {
+          "id": "nvl-7th-republic",
+          "type": "novel",
+          "title": "제7성간공화국",
+          "role": "original"
+        }
+      ]
+    },
+    {
+      "id": "prj-hyangdan-baksa",
+      "title": "향단이와 변사또",
+      "kind": "series",
+      "counts": {
+        "novel": 1
+      },
+      "works": [
+        {
+          "id": "nvl-hyangdan-baksa",
+          "type": "novel",
+          "title": "향단이와 변사또",
+          "role": "original"
+        }
+      ]
+    },
+    {
+      "id": "prj-hd2lab-records",
+      "title": "HD2Lab Records",
+      "kind": "anthology",
+      "counts": {
+        "music": 7
+      },
+      "works": [
+        {
+          "id": "mus-firstflow-morning-light",
+          "type": "music",
+          "title": "Morning Light",
+          "role": "soundtrack"
+        },
+        {
+          "id": "mus-firstflow-off-script",
+          "type": "music",
+          "title": "대본대로 안 돼",
+          "role": "soundtrack"
+        },
+        {
+          "id": "mus-firstflow-oh-my",
+          "type": "music",
+          "title": "어머 어쩌지",
+          "role": "soundtrack"
+        },
+        {
+          "id": "mus-firstflow-pink-steps",
+          "type": "music",
+          "title": "분홍빛 걸음",
+          "role": "soundtrack"
+        },
+        {
+          "id": "mus-firstflow-our-season",
+          "type": "music",
+          "title": "그 계절의 우리",
+          "role": "soundtrack"
+        },
+        {
+          "id": "mus-masan-bay-winter",
+          "type": "music",
+          "title": "마산만 겨울 풍경",
+          "role": "soundtrack"
+        },
+        {
+          "id": "mus-valkyrie-eira-trailer",
+          "type": "music",
+          "title": "VALKYRIE EIRA Trailer Theme",
+          "role": "soundtrack"
+        }
+      ]
+    },
+    {
+      "id": "prj-valkyrie",
+      "title": "Valkyrie ~ Ashen Gate ~",
+      "kind": "single",
+      "counts": {
+        "story": 1
+      },
+      "works": [
+        {
+          "id": "sty-valkyrie",
+          "type": "story",
+          "title": "Valkyrie ~ Ashen Gate ~",
+          "role": "adaptation"
+        }
+      ]
+    }
+  ]
+}

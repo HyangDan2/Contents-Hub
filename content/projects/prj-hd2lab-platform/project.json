@@ -1,0 +1,52 @@
+{
+  "id": "prj-hd2lab-platform",
+  "type": "project",
+  "slug": "hd2lab-platform",
+  "title": "HD²LAB Platform",
+  "description": "HD²LAB의 정적 웹 플랫폼(허브·앱) 자체를 묶는 상위 프로젝트. 플랫폼 공통 제작 기록(워크오더·QA·릴리스)의 project_id로 쓰인다.",
+  "project_id": null,
+  "version": "1.0.0",
+  "status": "In Production",
+  "visibility": "Private",
+  "created_at": "2026-12-10T09:40:00+09:00",
+  "updated_at": "2026-12-10T09:40:00+09:00",
+  "cover": null,
+  "assets": [],
+  "relations": [],
+  "tags": [
+    "platform",
+    "web"
+  ],
+  "language": "ko",
+  "authors": [
+    {
+      "name": "HD2Lab",
+      "role": "author"
+    }
+  ],
+  "fixture": false,
+  "kind": "universe",
+  "synopsis": "플랫폼 공통 제작 기록을 묶는 메타 프로젝트이며, 작품 IP가 아니다.",
+  "works": [
+    {
+      "work_id": "pro-wo-contents-hub-01",
+      "role": "original",
+      "note": "Contents Hub 워크오더"
+    }
+  ],
+  "leads": [],
+  "roadmap": [
+    {
+      "phase": "Phase 02 구현",
+      "status": "done"
+    },
+    {
+      "phase": "Phase 03 QA",
+      "status": "active"
+    },
+    {
+      "phase": "Phase 04 릴리스",
+      "status": "planned"
+    }
+  ]
+}

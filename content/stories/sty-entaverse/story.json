@@ -1,0 +1,403 @@
+{
+  "id": "sty-entaverse",
+  "type": "story",
+  "slug": "welcome-to-entaverse",
+  "title": "놀러와요 엔타버스",
+  "description": "엔타버스라는 가상 공간에서 벌어지는 늙크크들의 일상 이야기. HD2 Stories 연재 웹툰.",
+  "project_id": "prj-entaverse",
+  "version": "1.0.0",
+  "status": "Published",
+  "visibility": "Public",
+  "created_at": "2026-12-10T09:40:00+09:00",
+  "updated_at": "2026-12-10T09:40:00+09:00",
+  "cover": {
+    "path": "content/stories/sty-entaverse/assets/cover.webp",
+    "alt": "놀러와요 엔타버스 표지",
+    "width": 1024,
+    "height": 1536
+  },
+  "assets": [
+    {
+      "asset_id": "cover",
+      "kind": "cover",
+      "path": "content/stories/sty-entaverse/assets/cover.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "놀러와요 엔타버스 표지",
+      "sha256": "f9b2fe9632b25022a0794e83d3751f53d01991e7b64d386f01afd107e03503f5",
+      "bytes": 206752
+    },
+    {
+      "asset_id": "ep09-cut-01",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/86d81ed5-1ccb-4f51-893c-b91315a80d0d-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 1"
+    },
+    {
+      "asset_id": "ep09-cut-02",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/1fcd640f-31c1-4b7b-961e-46ccc9b8663b-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 2"
+    },
+    {
+      "asset_id": "ep09-cut-03",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/fc2f4043-fe3f-438f-b5e4-5d78d5df33e9-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 3"
+    },
+    {
+      "asset_id": "ep09-cut-04",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/32a7662f-c1b9-4a44-9dd1-bc026773bf25-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 4"
+    },
+    {
+      "asset_id": "ep09-cut-05",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/7e9bf790-b09c-47fa-bbf9-03cd69e390cd-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 5"
+    },
+    {
+      "asset_id": "ep09-cut-06",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/bc1e4c07-e5bb-4a92-86b1-794434b19971-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 6"
+    },
+    {
+      "asset_id": "ep09-cut-07",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/4dc17c5d-3fa0-4513-85e9-03864fd06a9f-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 7"
+    },
+    {
+      "asset_id": "ep09-cut-08",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/6d177a9b-5ebe-4fd2-8607-0abeb87f4739-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 8"
+    },
+    {
+      "asset_id": "ep09-cut-09",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/ac0996b9-a007-4b68-8446-23dce4bbea62-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 9"
+    },
+    {
+      "asset_id": "ep09-cut-10",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/e7040e00-0049-4c87-9a46-f9239a4c6510-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 10"
+    },
+    {
+      "asset_id": "ep09-cut-11",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/bf7daa9d-fbdc-45d4-adfe-9163a4fbc6d8-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 11"
+    },
+    {
+      "asset_id": "ep09-cut-12",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/a31719b9-4e70-43ea-bb5d-a617196cc14e-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 12"
+    },
+    {
+      "asset_id": "ep09-cut-13",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/c669f2bc-2b90-4087-a1e6-a2c69f91c0b8-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 13"
+    },
+    {
+      "asset_id": "ep09-cut-14",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/c57eea97-76a9-435d-8689-f6c99734e495-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 14"
+    },
+    {
+      "asset_id": "ep09-cut-15",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/f6bb62b1-8d9f-4963-8b42-b15eaf987f66-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 15"
+    },
+    {
+      "asset_id": "ep09-cut-16",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/051e530e-89d4-4e37-8205-aedfb39dbe11-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 16"
+    },
+    {
+      "asset_id": "ep09-cut-17",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/1e15ba96-73bf-447b-afc4-8b66951aca1e-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 17"
+    },
+    {
+      "asset_id": "ep09-cut-18",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/d1474e77-edce-4e8f-9771-04f1bd0ca516-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 18"
+    },
+    {
+      "asset_id": "ep09-cut-19",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/e3710a69-0692-49c0-a747-4e91b8d5e753-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 19"
+    },
+    {
+      "asset_id": "ep09-cut-20",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/fc0afb61-b9fa-4a9b-bb55-4ee863a663dc-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 20"
+    },
+    {
+      "asset_id": "ep09-cut-21",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/30830699-9891-49e8-9954-32720cfb4d76-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 21"
+    },
+    {
+      "asset_id": "ep09-cut-22",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/406670de-2de7-4d1e-abd3-fc37ff36e7ee-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 22"
+    },
+    {
+      "asset_id": "ep09-cut-23",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/369d69ce-890d-41ae-8747-5d7af4948435-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 23"
+    },
+    {
+      "asset_id": "ep09-cut-24",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/061461a6-14c8-48d3-90f6-6f8b44e00508-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 24"
+    },
+    {
+      "asset_id": "ep09-cut-25",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/49e5da99-9634-480d-a0ea-ec073f807d77-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 25"
+    },
+    {
+      "asset_id": "ep09-cut-26",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/47bc5ef8-16ad-48fb-bc8c-c74bda8e1114-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 26"
+    },
+    {
+      "asset_id": "ep09-cut-27",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/2c13e390-f04a-460d-9e7d-7956535f74fd-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 27"
+    },
+    {
+      "asset_id": "ep09-cut-28",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/f535b3b2-71f7-4acf-979e-7ab866fa7462-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 28"
+    },
+    {
+      "asset_id": "ep09-cut-29",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/eed2883d-04da-464a-8e87-0940a7472953-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 29"
+    },
+    {
+      "asset_id": "ep09-cut-30",
+      "kind": "cut",
+      "external_url": "https://hd2lab.duckdns.org/stories/media/mxdv2uo0-68f53669ea/b6058187-5be9-4d86-a24f-e1d39a469546-page-1440.webp",
+      "mime": "image/webp",
+      "status": "approved",
+      "alt": "9화 컷 30"
+    }
+  ],
+  "relations": [
+    {
+      "rel": "set_in",
+      "target_id": "wld-entaverse"
+    }
+  ],
+  "tags": [
+    "webtoon",
+    "ongoing"
+  ],
+  "language": "ko",
+  "authors": [
+    {
+      "name": "HD2Lab",
+      "role": "artist"
+    }
+  ],
+  "fixture": false,
+  "format": "webtoon",
+  "production_spec": {
+    "width": 1080,
+    "height": 1920,
+    "safe_top": 0.1,
+    "safe_bottom": 0.12,
+    "cut_min_height": 1920,
+    "speech_bubble_rule": "화자별 모양·꼬리 방향 구분, 한 컷 3개 이하"
+  },
+  "episodes": [
+    {
+      "number": 1,
+      "title": "31억짜리 꿈",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/1/",
+      "published_at": "2026-11-13T00:00:00+09:00"
+    },
+    {
+      "number": 2,
+      "title": "나 혼자만 레벨업 ~ 초소형 카메라와 오푸스 섹스 ~",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/2/",
+      "published_at": "2026-11-13T00:00:00+09:00"
+    },
+    {
+      "number": 3,
+      "title": "충동은 영업, 책임은 고객센터",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/3/",
+      "published_at": "2026-11-14T00:00:00+09:00"
+    },
+    {
+      "number": 4,
+      "title": "삼하전자 ~나쁜놈들 전성시대~",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/4/",
+      "published_at": "2026-11-14T00:00:00+09:00"
+    },
+    {
+      "number": 5,
+      "title": "호출벨을 눌렀더니 갑자기 피의자가 된 건에 대해",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/5/",
+      "published_at": "2026-11-18T00:00:00+09:00"
+    },
+    {
+      "number": 6,
+      "title": "삼백따리 주제에",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/6/",
+      "published_at": "2026-12-06T00:00:00+09:00"
+    },
+    {
+      "number": 7,
+      "title": "어차피 내 돈이잖아요 ~ 사라진 440만 원의 행방 ~",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/7/",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "number": 8,
+      "title": "9년, 9초 ~ 열심히 왜 살아? ㅋㅋ ~",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/8/",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "number": 9,
+      "title": "일을 왜 해? 육아휴직 쓰면 되지^^ ~ 나쁜 년들 전성시대 ~",
+      "status": "Published",
+      "published_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/episodes/9/",
+      "published_at": "2026-12-07T00:00:00+09:00",
+      "cuts": [
+        "ep09-cut-01",
+        "ep09-cut-02",
+        "ep09-cut-03",
+        "ep09-cut-04",
+        "ep09-cut-05",
+        "ep09-cut-06",
+        "ep09-cut-07",
+        "ep09-cut-08",
+        "ep09-cut-09",
+        "ep09-cut-10",
+        "ep09-cut-11",
+        "ep09-cut-12",
+        "ep09-cut-13",
+        "ep09-cut-14",
+        "ep09-cut-15",
+        "ep09-cut-16",
+        "ep09-cut-17",
+        "ep09-cut-18",
+        "ep09-cut-19",
+        "ep09-cut-20",
+        "ep09-cut-21",
+        "ep09-cut-22",
+        "ep09-cut-23",
+        "ep09-cut-24",
+        "ep09-cut-25",
+        "ep09-cut-26",
+        "ep09-cut-27",
+        "ep09-cut-28",
+        "ep09-cut-29",
+        "ep09-cut-30"
+      ],
+      "cut_count": 30
+    }
+  ],
+  "external": {
+    "provider": "hd2-stories",
+    "work_slug": "welcome-to-entaverse",
+    "work_url": "https://hd2lab.duckdns.org/stories/works/welcome-to-entaverse/",
+    "status": "ongoing"
+  },
+  "publishing_cadence": "비정기 연재"
+}

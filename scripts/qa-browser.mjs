@@ -2,9 +2,11 @@
 // qa-browser.mjs — Playwright verification of a built Contents Hub artifact.
 // Desktop 1920×1080 / 1440×900 and mobile 390×844, light & dark, console errors,
 // horizontal overflow, navigation, 3-panel reader, search/filter and the private/
-// public boundary. Screenshots go to /workspace/downloads/contents-hub-phase02-04/.
+// public boundary. Screenshots go to /workspace/downloads/contents-hub-phase02-04/ when that
+// workspace exists and is writable, otherwise to a temp dir (CI runners have no /workspace).
 import { spawn } from 'node:child_process';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { accessSync, constants, mkdirSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
 import { LAUNCH_ARGS } from './lib/browser-env.mjs';
@@ -17,12 +19,34 @@ const argOf = (name, fallback) => {
 };
 const AUDIENCE = argOf('--audience', 'public');
 const DIST = argOf('--dist', AUDIENCE === 'internal' ? 'web/dist-internal' : 'web/dist');
-const OUT = argOf('--out', '/workspace/downloads/contents-hub-phase02-04');
 const PORT = Number(argOf('--port', AUDIENCE === 'internal' ? '8082' : '8081'));
 const BASE = `http://127.0.0.1:${PORT}/Contents-Hub/`;
 const REPORT = argOf('--report', `docs/qa/e2e-${AUDIENCE}.json`);
 
-mkdirSync(OUT, { recursive: true });
+// Screenshot destination. The author's local workspace keeps its downloads folder; a CI runner
+// (no /workspace, or one that is not writable) and any sandbox fall back to the OS temp dir.
+const WORKSPACE_OUT = '/workspace/downloads/contents-hub-phase02-04';
+const FALLBACK_OUT = join(tmpdir(), 'contents-hub-phase02-04');
+
+function defaultOutDir() {
+  if (process.env.CI) return FALLBACK_OUT;
+  try {
+    accessSync('/workspace', constants.W_OK);
+    return WORKSPACE_OUT;
+  } catch {
+    return FALLBACK_OUT;
+  }
+}
+
+let OUT = argOf('--out', defaultOutDir());
+try {
+  mkdirSync(OUT, { recursive: true });
+} catch (error) {
+  if (OUT === FALLBACK_OUT) throw error;
+  console.warn(`screenshots: cannot write ${OUT} (${error.code ?? error.message}); using ${FALLBACK_OUT}`);
+  OUT = FALLBACK_OUT;
+  mkdirSync(OUT, { recursive: true });
+}
 
 const server = spawn(process.execPath, ['scripts/serve-dist.mjs', '--dir', DIST, '--port', String(PORT)], {
   stdio: ['ignore', 'pipe', 'pipe'],

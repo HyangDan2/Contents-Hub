@@ -44,6 +44,17 @@
 - 단위 8/8 · 공개 E2E 33/33 · 내부 E2E 33/33 · audit strict 0 findings · 콘솔 오류 0.
 - 스크린샷: `/workspace/downloads/contents-hub-phase02-04/{public,internal}/`
 
+## 배포 기록
+
+| 항목 | 값 |
+| --- | --- |
+| 원격 저장소 | `HyangDan2/Contents-Hub` (Private) |
+| main | `924c46d` (구현 릴리스) — 이후 문서 정정 커밋이 뒤따름 |
+| 태그 | `v0.1.0` → `924c46d` (구현 커밋) |
+| 워크플로 파일 | 커밋 불가 — App `workflows` 권한 없음(거부됨). `docs/ci/pages.yml.example`로 보관 |
+| Actions | 워크플로 0개 · 실행 0건 |
+| 공개 URL | `https://hyangdan2.github.io/Contents-Hub/` → **404** |
+
 ## 알려진 제약
 
 | 항목 | 상태 |

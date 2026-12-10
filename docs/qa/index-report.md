@@ -1,11 +1,11 @@
 # Content index report
 
-- generated_at: 2026-12-10T01:32:15+00:00
-- commit: cd0b4fc
-- audience: public + internal preview
+- generated_at: 2026-12-10T01:37:19+00:00
+- commit: 924c46d
+- audience: public (release)
 - documents: 23
 - public items: 16
-- internal items: 23
+- internal items: not generated
 
 ## Public counts
 

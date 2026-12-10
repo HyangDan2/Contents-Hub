@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "date": "2026-12-10",
   "wo": "WO-CONTENTS-HUB-01",
-  "commit": "cd0b4fc",
+  "commit": "924c46d",
   "stack": {
     "build": "Vite 6",
     "framework": "React 19",
@@ -35,8 +35,10 @@
   },
   "deployment": {
     "status": "blocked",
-    "reason": "private repository + GitHub Free plan: Pages unavailable",
-    "target": "https://hyangdan2.github.io/Contents-Hub/"
+    "reason": "workflow file rejected (App workflows permission) + private repository Pages unavailable on current plan",
+    "target": "https://hyangdan2.github.io/Contents-Hub/",
+    "http_status": 404
   },
-  "screenshots": "/workspace/downloads/contents-hub-phase02-04/"
+  "screenshots": "/workspace/downloads/contents-hub-phase02-04/",
+  "tag": "v0.1.0"
 }

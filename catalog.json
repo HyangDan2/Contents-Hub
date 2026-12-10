@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T01:32:15+00:00",
+  "generated_at": "2026-12-10T01:37:19+00:00",
   "audience": "public",
   "source": {
     "repo": "HyangDan2/Contents-Hub",
     "branch": "main",
-    "commit": "cd0b4fc",
+    "commit": "924c46d",
     "generator": "build-content-index/1"
   },
   "counts": {

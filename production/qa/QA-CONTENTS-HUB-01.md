@@ -34,7 +34,7 @@
 
 ## unverified
 
-- GitHub Pages 실제 배포 URL (Private 저장소 + Free 플랜 → Pages 미제공, 공개 서빙 미확인)
+- GitHub Pages 실제 배포 URL — 원격 push(`924c46d`, `v0.1.0`)는 성공했으나 ① App `workflows` 권한 없음으로 워크플로 파일 거부 ② Private 저장소 + 현재 플랜에 Pages 없음 ③ Pages API 403 ④ 공개 URL 404
 - 모바일 실기기(iOS Safari·Android WebView) — 컨테이너 Chromium 에뮬레이션만 수행
 - 외부 SONA·Stories URL의 장기 가용성 (2026-12-10 200 확인)
 

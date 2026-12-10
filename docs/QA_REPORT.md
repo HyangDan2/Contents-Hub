@@ -100,7 +100,7 @@
 
 ## 7. UNVERIFIED
 
-- **GitHub Pages 실제 배포 URL**: 원격 저장소가 **Private**이며 GitHub Free 플랜에서는 Private 저장소 Pages가 제공되지 않습니다. 원격 push 후 Actions 실행 가능 여부만 확인했고, 공개 URL(`https://hyangdan2.github.io/Contents-Hub/`)의 실제 서빙은 확인하지 못했습니다.
+- **GitHub Pages 실제 배포 URL**: 원격 `main` push는 성공했지만(커밋 `924c46d`, 태그 `v0.1.0`), Pickle GitHub App에 `workflows` 권한이 없어 `.github/workflows/pages.yml` 푸시가 거부되었습니다. 워크플로 파일은 `docs/ci/pages.yml.example`로 보관했고, Actions 워크플로 0개·실행 0건(`gh api …/actions/workflows`), Pages API 403(권한 없음), 공개 URL은 **404**입니다. 또한 저장소가 Private이고 현재 플랜에 Private 저장소 Pages가 없어, 소유자가 Pages를 켜기 전까지 배포할 수 없습니다.
 - **모바일 실기기**: 컨테이너 Chromium 에뮬레이션만 수행(iOS Safari·Android WebView 실측 아님).
 - **외부 자산 장기 가용성**: SONA·HD2 Stories URL은 2026-12-10 시점 200 확인. 서명·만료 URL은 사용하지 않았습니다.
 

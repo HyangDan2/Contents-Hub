@@ -110,16 +110,18 @@ production/   워크오더·QA·릴리스 (공개 금지)
 
 | 항목 | 상태 |
 | --- | --- |
-| 원격 저장소 | `HyangDan2/Contents-Hub` (Private) — push 가능 |
-| Workflow | `.github/workflows/pages.yml` 커밋 (8단계 게이트) |
-| Pages | **미확인/불가** — Private 저장소 Pages는 Pro/Team/Enterprise 필요, 현재 플랜 Free |
-| 공개 URL | `https://hyangdan2.github.io/Contents-Hub/` — 라이브 아님 |
+| 원격 저장소 | `HyangDan2/Contents-Hub` (Private) — **push 완료** `924c46d` |
+| 태그 | `v0.1.0` 푸시 완료 |
+| Workflow | **거부됨** — App `workflows` 권한 없음. 원본은 `docs/ci/pages.yml.example` |
+| Actions | 워크플로 0개 · 실행 0건 (`gh api …/actions/workflows`) |
+| Pages | API 403 (App `pages` 권한 없음) · Private 저장소 + Free 플랜 → Pages 미제공 |
+| 공개 URL | `https://hyangdan2.github.io/Contents-Hub/` → **404** |
 
 선택지: ① 저장소 Public 전환 ② Pages 포함 플랜 ③ 서버 SSO 프리뷰(`dist-internal`) — `docs/DEPLOYMENT_GUIDE.md` §4.
 
 ## 6. UNVERIFIED
 
-- GitHub Pages 실제 배포 URL 및 Actions 실행 결과 (Private + Free 플랜)
+- GitHub Pages 실제 배포 URL 및 Actions 실행 결과 (워크플로 파일 거부 + Private 저장소 Pages 미제공 → 실행 자체가 없음)
 - 모바일 실기기(iOS Safari·Android WebView) — 컨테이너 Chromium 에뮬레이션만
 - 외부 SONA·HD2 Stories URL 장기 가용성 (2026-12-10 200 확인)
 

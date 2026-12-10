@@ -2,6 +2,10 @@
 
 - 대상: 로컬 프리뷰, 릴리스 빌드, GitHub Pages 배포
 - 현재 상태(2026-12-10): 저장소 `HyangDan2/Contents-Hub` = **Private**, GitHub 플랜 = Free → **Private 저장소 Pages 미제공**
+- 원격 `main` = `924c46d`, 태그 `v0.1.0` 푸시 완료. Actions 워크플로 0개, 공개 URL `404`.
+- `.github/workflows/pages.yml` 푸시는 App 권한 때문에 거부됨:
+  `remote rejected … refusing to allow a GitHub App to create or update workflow '.github/workflows/pages.yml' without 'workflows' permission`
+  → 워크플로 원본은 `docs/ci/pages.yml.example`에 있습니다.
 - 따라서 v0.1.0의 배포는 **보류(BLOCKED)** 상태이며, 아래 3가지 경로 중 하나가 필요합니다.
 
 ---

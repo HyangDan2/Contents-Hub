@@ -9,14 +9,15 @@
 
 ## 1. 한 줄 결과
 
-정적 SPA와 빌드 타임 인덱서로 창작 자산 허브를 구축했고, **공개 16항목 / 비공개 7항목**을 단일 판정 지점에서 분리했습니다.
+정적 SPA와 빌드 타임 인덱서로 창작 자산 허브를 구축했고, **공개 18항목 / 비공개 5항목**을 단일 판정 지점에서 분리했습니다.
+(2026-12-10 10:50 갱신 — `chr-hyangdani`·`wld-entaverse`를 `Approved` → `Published`로 전환, 16 → 18항목)
 모든 게이트(스키마·단위·타입·빌드·E2E·유출 검사)가 통과했으며, GitHub Pages 배포만 저장소가 Private이고 현재 플랜에 Pages가 없어 **보류**입니다.
 
 | 항목 | 값 |
 | --- | --- |
 | 콘텐츠 문서 | 23 (Novel 2 · Story 2 · Music 7 · Character 1 · World 1 · Motion 1 · Project 6 · Production 3) |
-| 공개 인덱스 | 16 items (`music 7`, `novel 2`, `story 2`, `project 5`) |
-| 비공개 | `chr-hyangdani`(Approved) · `wld-entaverse`(Approved) · `mot-masan-bay-winter`(Private) · `pro-*`(3) · `prj-hd2lab-platform` |
+| 공개 인덱스 | 18 items (`music 7`, `novel 2`, `project 5`, `story 2`, `character 1`, `world 1`) |
+| 비공개 | `mot-masan-bay-winter`(Private) · `pro-*`(3) · `prj-hd2lab-platform` |
 | 단위 테스트 | 8/8 PASS |
 | 공개 E2E | 33/33 PASS · 콘솔 오류 0 |
 | 내부 E2E | 33/33 PASS · 콘솔 오류 0 |
@@ -110,12 +111,14 @@ production/   워크오더·QA·릴리스 (공개 금지)
 
 | 항목 | 상태 |
 | --- | --- |
-| 원격 저장소 | `HyangDan2/Contents-Hub` (Private) — **push 완료** `924c46d` |
+| 원격 저장소 | `HyangDan2/Contents-Hub` (Private) — **push 완료** `924c46d` · 최신 `main 2b9a11b` (캐릭터·세계관 Published 반영) |
 | 태그 | `v0.1.0` 푸시 완료 |
 | Workflow | **거부됨** — App `workflows` 권한 없음. 원본은 `docs/ci/pages.yml.example` |
 | Actions | 워크플로 0개 · 실행 0건 (`gh api …/actions/workflows`) |
 | Pages | API 403 (App `pages` 권한 없음) · Private 저장소 + Free 플랜 → Pages 미제공 |
 | 공개 URL | `https://hyangdan2.github.io/Contents-Hub/` → **404** |
+
+재확인 (2026-12-10 10:50, `main 2b9a11b` 푸시 시점): 저장소 여전히 `private`(`gh api … --jq .private` → `true`), `workflows` 권한 여전히 없음(임시 브랜치에 워크플로 파일을 푸시해 `refusing to allow a GitHub App to create or update workflow … without 'workflows' permission` 재현), `pages` API도 403(`Resource not accessible by integration`). 두 조건 중 하나라도 남아 있으면 Pages 단계는 진행하지 않는다.
 
 선택지: ① 저장소 Public 전환 ② Pages 포함 플랜 ③ 서버 SSO 프리뷰(`dist-internal`) — `docs/DEPLOYMENT_GUIDE.md` §4.
 
@@ -128,6 +131,6 @@ production/   워크오더·QA·릴리스 (공개 금지)
 ## 7. 다음 단계
 
 1. 배포 경로 결정(위 ①②③) → `main` push 시 Actions가 게이트 실행.
-2. 캐릭터·세계관 `Published` 전환 승인 시 공개 사이트에 자동 반영(코드 수정 불필요).
+2. ~~캐릭터·세계관 `Published` 전환~~ — **완료** (`2b9a11b`, 공개 인덱스 18항목). 공개 사이트 반영은 배포 경로가 열리면 그대로 따라온다(코드 수정 불필요).
 3. LJÓMA 렌더 공개 URL 확보 시 `content/motion/mot-masan-bay-winter/motion.json`의 `video.url`만 채움.
 4. 기존 6대 허브 내비 연결은 별도 승인 후 진행.

@@ -57,8 +57,9 @@
 
 | 검사 | 방법 | 결과 |
 | --- | --- | --- |
-| 공개 DOM에 Private ID 없음 | `chr-hyangdani` · `wld-entaverse` · `mot-masan-bay-winter` · `pro-*` 문자열 검색 | 0건 |
-| Private 직접 URL | `#/characters/chr-hyangdani` 접근 → 캐릭터 미렌더 | PASS |
+| 공개 DOM에 Private ID 없음 | 공개 빌드에서 빠진 ID(`mot-masan-bay-winter` · `pro-*` · `prj-hd2lab-platform`) 문자열 검색 — `content/` 판정에서 유도 | 0건 |
+| Private 직접 URL | 비공개 항목의 직접 URL 접근 → 미렌더 (`mot-masan-bay-winter`로 검증) | PASS |
+| 게시된 캐릭터·세계관 상세 | `#/characters/chr-hyangdani` · `#/worlds/wld-entaverse` 직접 접근 → 제목 렌더 · `contract-error` 0 | PASS |
 | `data/_private` 미요청 | 공개 빌드 네트워크 요청 검사 | PASS |
 | `dist/data/_private` 부재 | 아티팩트 파일 목록 | PASS |
 | 항목 상세 JSON 누출 | 공개 detail의 `relations`·`project_id`·`world_id`·`works`·`appears_in`·`cast`에서 Private 참조 제거 | PASS (인덱서 수정 후 재검증) |
@@ -79,7 +80,7 @@
 | `public/desktop-1440-novel-3panel.png` | 소설 3-panel 리더 |
 | `public/desktop-1440-story.png` | 웹툰 리더(실제 컷) |
 | `public/desktop-1440-music.png` | 음악 플레이어·LRC |
-| `public/desktop-1440-empty-characters.png` | 공개 빌드의 빈 카테고리(비공개 격리 증빙) |
+| `public/desktop-1440-empty-motion.png` | 공개 빌드의 빈 카테고리(Motion — 비공개 격리 증빙) |
 | `public/desktop-1440-empty-production.png` | 공개 빌드의 Production 차단 |
 | `public/mobile-390-overview-light.png` / `-drawer.png` / `-novel.png` / `-music.png` | 모바일 |
 | `internal/desktop-1440-character.png` | 캐릭터(승인 원화·시트) |
@@ -117,3 +118,23 @@ node scripts/qa-browser.mjs --audience public
 node scripts/qa-browser.mjs --audience internal
 node scripts/audit-public.mjs --strict
 ```
+
+## 9. 2026-12-10 10:52 갱신 — 캐릭터·세계관 `Published` 전환 후 재검증
+
+`chr-hyangdani`(향단이)·`wld-entaverse`(엔타버스)를 `Approved` → `Published`로 올린 뒤 게이트를 다시 돌렸습니다.
+
+| 게이트 | 결과 |
+| --- | --- |
+| `npm run build:index` | public 18 items / 5 projects, internal 23 |
+| `npm run validate:content` | PASS — 0 error(s), 공개 제외 5건(모션 1·제작 3·비공개 프로젝트 1) |
+| `npm test` | 8/8 PASS |
+| `npm run build` | tsc 0 error · vite build 성공 · audit strict 0 findings |
+| `npm run audit:public -- --strict` | 53 files · public 18 · 0 fail / 0 strict findings |
+| `node scripts/qa-browser.mjs --audience public` | **35/35 PASS**, console error 0 |
+
+**회귀 결함 1건 수정** — `scripts/qa-browser.mjs`가 `chr-hyangdani`와 빈 `#/characters`를 게시 경계 증빙으로 하드코딩하고 있어,
+게시 직후 `direct URL of a private record does not render it`·`public empty category shows the empty state` 2건이 실패했습니다(31/33).
+경계 판정을 `content/`의 `publicationCheck()`에서 유도하도록 바꿔(비공개 프로브 `mot-masan-bay-winter`, 빈 카테고리 `motion`) 수정 후 35/35로 통과했습니다.
+게시된 캐릭터·세계관이 실제로 렌더되는지 확인하는 검사 2건(`character detail renders when published` · `world detail renders when published`)을 함께 추가했습니다.
+
+새 증빙: `docs/qa/screenshots/public-character-hyangdani.png` · `public-world-entaverse.png` · `public-empty-motion.png`, `docs/qa/e2e-public.json`.

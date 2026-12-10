@@ -2,12 +2,12 @@
   "audience": "public",
   "dist": "web/dist",
   "base": "http://127.0.0.1:8081/Contents-Hub/",
-  "generated_at": "2026-12-10T01:31:35.420Z",
+  "generated_at": "2026-12-10T01:52:44.142Z",
   "results": [
     {
       "name": "overview renders cards",
       "ok": true,
-      "note": "11 cards"
+      "note": "13 cards"
     },
     {
       "name": "1440 overview: no horizontal overflow",
@@ -72,7 +72,7 @@
     {
       "name": "search filters the library",
       "ok": true,
-      "note": "11 → 1"
+      "note": "13 → 1"
     },
     {
       "name": "empty search result shows empty state",
@@ -107,12 +107,22 @@
     {
       "name": "direct URL of a private record does not render it",
       "ok": true,
-      "note": ""
+      "note": "mot-masan-bay-winter"
     },
     {
       "name": "public empty category shows the empty state",
       "ok": true,
-      "note": ""
+      "note": "motion"
+    },
+    {
+      "name": "character detail renders when published",
+      "ok": true,
+      "note": "chr-hyangdani"
+    },
+    {
+      "name": "world detail renders when published",
+      "ok": true,
+      "note": "wld-entaverse"
     },
     {
       "name": "public production view exposes no records",
@@ -172,5 +182,5 @@
   ],
   "console_errors": [],
   "pass": true,
-  "screenshots": "/workspace/downloads/contents-hub-phase02-04/public"
+  "screenshots": "/workspace/downloads/contents-hub-phase02-04"
 }

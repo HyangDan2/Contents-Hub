@@ -8,6 +8,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
 import { LAUNCH_ARGS } from './lib/browser-env.mjs';
+import { loadDocuments, publicationCheck } from './lib/content.mjs';
 
 const args = process.argv.slice(2);
 const argOf = (name, fallback) => {
@@ -100,7 +101,20 @@ async function newPage(browser, viewport, theme) {
   return { context, page };
 }
 
-const PRIVATE_IDS = ['chr-hyangdani', 'wld-entaverse', 'mot-masan-bay-winter', 'prd', 'pro-wo-contents-hub-01', 'pro-qa-contents-hub-01', 'pro-release-v0-1-0'];
+// The publication boundary is derived from content/, never hardcoded: publishing a record
+// (e.g. chr-hyangdani · wld-entaverse on 2026-12-10) must not require editing this file.
+const ROUTE_SEGMENT = {
+  character: 'characters', world: 'worlds', story: 'stories',
+  novel: 'novels', music: 'music', motion: 'motion',
+};
+const CATEGORY_ORDER = ['character', 'world', 'story', 'novel', 'music', 'motion'];
+const allDocs = loadDocuments();
+const isPublic = ({ doc }) => publicationCheck(doc, {}).ok;
+const publicDocs = allDocs.filter(isPublic);
+const PRIVATE_IDS = allDocs.filter((entry) => !isPublic(entry)).map(({ doc }) => doc.id);
+const privateProbe = allDocs.find((entry) => !isPublic(entry) && ROUTE_SEGMENT[entry.doc.type]) ?? null;
+const emptyType = CATEGORY_ORDER.find((type) => !publicDocs.some(({ doc }) => doc.type === type)) ?? null;
+const publishedShowcase = publicDocs.filter(({ doc }) => doc.type === 'character' || doc.type === 'world');
 
 async function run() {
   await waitForServer();
@@ -204,17 +218,38 @@ async function run() {
       await page.waitForTimeout(600);
       notify('public build never requests data/_private', requests.every((url) => !url.includes('_private')), `${requests.length} requests`);
 
-      // a private record reached by its direct URL must not render
-      await page.goto(`${BASE}#/characters/chr-hyangdani`, { waitUntil: 'domcontentloaded' });
-      await page.waitForTimeout(700);
-      const privateBody = await page.evaluate(() => document.body.innerText);
-      const rendersPrivate = privateBody.includes('향단이') || privateBody.includes('chr-hyangdani');
-      notify('direct URL of a private record does not render it', !rendersPrivate);
+      // a record outside the public build reached by its direct URL must not render
+      if (privateProbe) {
+        const probe = privateProbe.doc;
+        await page.goto(`${BASE}#/${ROUTE_SEGMENT[probe.type]}/${probe.id}`, { waitUntil: 'domcontentloaded' });
+        await page.waitForTimeout(700);
+        const privateBody = await page.evaluate(() => document.body.innerText);
+        const rendersPrivate = privateBody.includes(probe.title) || privateBody.includes(probe.id);
+        notify('direct URL of a private record does not render it', !rendersPrivate, probe.id);
+      } else {
+        notify('direct URL of a private record does not render it', true, 'no private routable record');
+      }
 
-      await page.goto(`${BASE}#/characters`, { waitUntil: 'domcontentloaded' });
-      await page.waitForTimeout(500);
-      notify('public empty category shows the empty state', (await page.locator('[data-testid="empty-state"]').count()) > 0);
-      await shot(page, 'desktop-1440-empty-characters');
+      // a category with no published record shows the empty state
+      if (emptyType) {
+        await page.goto(`${BASE}#/${ROUTE_SEGMENT[emptyType]}`, { waitUntil: 'domcontentloaded' });
+        await page.waitForTimeout(500);
+        notify('public empty category shows the empty state', (await page.locator('[data-testid="empty-state"]').count()) > 0, emptyType);
+        await shot(page, `desktop-1440-empty-${emptyType}`);
+      } else {
+        notify('public empty category shows the empty state', true, 'every category has a published record');
+      }
+
+      // a published character / world must render at its direct URL (post-publish coverage)
+      for (const { doc } of publishedShowcase) {
+        await page.goto(`${BASE}#/${ROUTE_SEGMENT[doc.type]}/${doc.id}`, { waitUntil: 'domcontentloaded' });
+        await page.waitForTimeout(700);
+        await settle(page);
+        const showcaseBody = await page.evaluate(() => document.body.innerText);
+        const contractError = await page.locator('[data-testid="contract-error"]').count();
+        notify(`${doc.type} detail renders when published`, showcaseBody.includes(doc.title) && contractError === 0, doc.id);
+        await shot(page, `desktop-1440-${ROUTE_SEGMENT[doc.type]}-${doc.slug}`);
+      }
 
       await page.goto(`${BASE}#/production`, { waitUntil: 'domcontentloaded' });
       await page.waitForTimeout(500);

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "audience": "public",
+  "generated_at": "2026-12-10T01:48:02+00:00",
+  "item": {
+    "id": "wld-entaverse",
+    "type": "world",
+    "slug": "entaverse",
+    "title": "엔타버스",
+    "description": "『놀러와요 엔타버스』의 배경이 되는 가상 공간. 공개된 작품 소개 문장만으로 정리한 세계관 기록이며, 장소·연표는 후속 회차에서 채운다.",
+    "project_id": "prj-entaverse",
+    "version": "1.0.0",
+    "status": "Published",
+    "visibility": "Public",
+    "created_at": "2026-12-10T09:40:00+09:00",
+    "updated_at": "2026-12-10T10:45:00+09:00",
+    "cover": {
+      "path": "content/stories/sty-entaverse/assets/cover.webp",
+      "alt": "엔타버스 세계관 표지",
+      "width": 1024,
+      "height": 1536
+    },
+    "assets": [],
+    "relations": [
+      {
+        "rel": "related_to",
+        "target_id": "sty-entaverse",
+        "note": "이 세계를 배경으로 하는 작품"
+      }
+    ],
+    "tags": [
+      "virtual-space",
+      "entaverse"
+    ],
+    "language": "ko",
+    "authors": [
+      {
+        "name": "HD2Lab",
+        "role": "author"
+      }
+    ],
+    "fixture": false,
+    "summary_path": "content/worlds/wld-entaverse/world.md",
+    "era": "가상 공간",
+    "rules": [],
+    "places": [
+      {
+        "id": "entaverse",
+        "name": "엔타버스",
+        "description": "작품 소개에 나오는 가상 공간. 늙크크들의 일상이 벌어지는 무대."
+      }
+    ],
+    "timeline": [],
+    "cast": [
+      {
+        "character_id": "chr-hyangdani",
+        "relation": "Stories 리더 안내"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "rel": "related_to",
+      "target_id": "sty-entaverse",
+      "title": "놀러와요 엔타버스",
+      "type": "story",
+      "status": "Published",
+      "cover": {
+        "path": "content/stories/sty-entaverse/assets/cover.webp",
+        "alt": "놀러와요 엔타버스 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "note": "이 세계를 배경으로 하는 작품"
+    }
+  ],
+  "backlinks": [
+    {
+      "rel": "set_in",
+      "source_id": "nvl-7th-republic",
+      "title": "제7성간공화국",
+      "type": "novel",
+      "status": "Published"
+    },
+    {
+      "rel": "set_in",
+      "source_id": "sty-entaverse",
+      "title": "놀러와요 엔타버스",
+      "type": "story",
+      "status": "Published"
+    }
+  ],
+  "project": {
+    "id": "prj-entaverse",
+    "title": "놀러와요 엔타버스",
+    "kind": "series"
+  }
+}

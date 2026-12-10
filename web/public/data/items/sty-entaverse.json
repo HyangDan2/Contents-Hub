@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audience": "public",
-  "generated_at": "2026-12-10T01:37:19+00:00",
+  "generated_at": "2026-12-10T01:48:02+00:00",
   "item": {
     "id": "sty-entaverse",
     "type": "story",
@@ -272,7 +272,12 @@
         "alt": "9화 컷 30"
       }
     ],
-    "relations": [],
+    "relations": [
+      {
+        "rel": "set_in",
+        "target_id": "wld-entaverse"
+      }
+    ],
     "tags": [
       "webtoon",
       "ongoing"
@@ -400,8 +405,38 @@
     },
     "publishing_cadence": "비정기 연재"
   },
-  "relations": [],
-  "backlinks": [],
+  "relations": [
+    {
+      "rel": "set_in",
+      "target_id": "wld-entaverse",
+      "title": "엔타버스",
+      "type": "world",
+      "status": "Published",
+      "cover": {
+        "path": "content/stories/sty-entaverse/assets/cover.webp",
+        "alt": "엔타버스 세계관 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "note": null
+    }
+  ],
+  "backlinks": [
+    {
+      "rel": "related_to",
+      "source_id": "chr-hyangdani",
+      "title": "향단이",
+      "type": "character",
+      "status": "Published"
+    },
+    {
+      "rel": "related_to",
+      "source_id": "wld-entaverse",
+      "title": "엔타버스",
+      "type": "world",
+      "status": "Published"
+    }
+  ],
   "project": {
     "id": "prj-entaverse",
     "title": "놀러와요 엔타버스",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audience": "public",
-  "generated_at": "2026-12-10T01:37:19+00:00",
+  "generated_at": "2026-12-10T01:48:02+00:00",
   "item": {
     "id": "mus-firstflow-off-script",
     "type": "music",
@@ -34,7 +34,13 @@
         "bytes": 3659972
       }
     ],
-    "relations": [],
+    "relations": [
+      {
+        "rel": "related_to",
+        "target_id": "chr-hyangdani",
+        "note": "보컬 페르소나"
+      }
+    ],
     "tags": [
       "music",
       "sona",
@@ -74,7 +80,22 @@
       "lyrics_url": "https://hd2lab.duckdns.org/sona/api/v1/tracks/5d4fec9d2a3876ef6899425f/lyrics"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "rel": "related_to",
+      "target_id": "chr-hyangdani",
+      "title": "향단이",
+      "type": "character",
+      "status": "Published",
+      "cover": {
+        "path": "content/characters/chr-hyangdani/assets/avatar-approved.png",
+        "alt": "향단이 승인 아바타",
+        "width": 1024,
+        "height": 1024
+      },
+      "note": "보컬 페르소나"
+    }
+  ],
   "backlinks": [],
   "project": {
     "id": "prj-hd2lab-records",

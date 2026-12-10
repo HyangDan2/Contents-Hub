@@ -1,4 +1,7 @@
 {
+  "chr-hyangdani": {
+    "approved_version": "v1.2"
+  },
   "mus-firstflow-morning-light": {
     "duration_sec": 165.056,
     "album": "Firstflow",
@@ -52,5 +55,9 @@
   "sty-valkyrie": {
     "episodes": 1,
     "format": "webtoon"
+  },
+  "wld-entaverse": {
+    "places": 1,
+    "cast": 1
   }
 }

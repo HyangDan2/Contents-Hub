@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "audience": "public",
+  "generated_at": "2026-12-10T01:48:02+00:00",
+  "item": {
+    "id": "chr-hyangdani",
+    "type": "character",
+    "slug": "hyangdani",
+    "title": "향단이",
+    "description": "HD²LAB 안내자 페르소나. HD2 Stories 리더 안내와 HD2Lingo 학습 파트너로 쓰이는 승인 아바타 1종이 기준 원화이며, 표정·의상·포즈 시트는 아직 제작되지 않았다.",
+    "project_id": null,
+    "version": "1.0.0",
+    "status": "Published",
+    "visibility": "Public",
+    "created_at": "2026-12-10T09:40:00+09:00",
+    "updated_at": "2026-12-10T10:45:00+09:00",
+    "cover": {
+      "path": "content/characters/chr-hyangdani/assets/avatar-approved.png",
+      "alt": "향단이 승인 아바타",
+      "width": 1024,
+      "height": 1024
+    },
+    "assets": [
+      {
+        "asset_id": "avatar-approved",
+        "kind": "character_sheet",
+        "path": "content/characters/chr-hyangdani/assets/avatar-approved.png",
+        "mime": "image/png",
+        "width": 1024,
+        "height": 1024,
+        "status": "approved",
+        "version": "1.2.0",
+        "alt": "향단이 승인 아바타",
+        "caption": "HD2 Stories 리더가 쓰는 공식 승인 아바타",
+        "sha256": "9b1f02531cbef04c6b841d89a05941720c16d550932a7b758df1b9d2cb112429",
+        "bytes": 1243590
+      }
+    ],
+    "relations": [
+      {
+        "rel": "related_to",
+        "target_id": "sty-entaverse",
+        "note": "Stories 리더 안내"
+      },
+      {
+        "rel": "related_to",
+        "target_id": "mus-firstflow-morning-light",
+        "note": "보컬 페르소나"
+      }
+    ],
+    "tags": [
+      "persona",
+      "guide",
+      "hyangdani"
+    ],
+    "language": "ko",
+    "authors": [
+      {
+        "name": "HD2Lab",
+        "role": "artist"
+      }
+    ],
+    "fixture": false,
+    "profile": {
+      "name": "향단이",
+      "name_en": "Hyangdani",
+      "role": "persona",
+      "affiliation": "HD²LAB",
+      "appearance": "라벤더-실버 장발을 트윈 번으로 묶고, 목에 시안색 링 헤드폰을 걸쳤다. 보라색 눈, 흰 재킷과 검은 톱. 웃는 얼굴과 윙크가 기본 표정.",
+      "personality": "밝고 다정하며, 모르는 것은 모른다고 말하고 확인한 것만 전한다.",
+      "speech_style": "밝은 해요체. 짧게 확인하고 바로 다음 행동을 제안한다."
+    },
+    "appears_in": [
+      {
+        "work_id": "sty-entaverse",
+        "billing": "cameo",
+        "note": "Stories 리더 안내"
+      },
+      {
+        "work_id": "nvl-7th-republic",
+        "billing": "cameo",
+        "note": "Stories 리더 안내"
+      },
+      {
+        "work_id": "nvl-hyangdan-baksa",
+        "billing": "cameo",
+        "note": "Stories 리더 안내"
+      },
+      {
+        "work_id": "sty-valkyrie",
+        "billing": "cameo",
+        "note": "Stories 리더 안내"
+      }
+    ],
+    "sheets": {
+      "character_sheet": [
+        "avatar-approved"
+      ],
+      "expression_sheet": [],
+      "costume_sheet": [],
+      "pose_reference": []
+    },
+    "approved_version": "v1.2",
+    "approved_asset_ids": [
+      "avatar-approved"
+    ],
+    "consistency_rules": [
+      "라벤더-실버 장발, 트윈 번 유지",
+      "목의 시안색 링 헤드폰 유지",
+      "눈 색 보라 유지",
+      "흰 재킷 + 검은 톱 조합 유지"
+    ]
+  },
+  "relations": [
+    {
+      "rel": "related_to",
+      "target_id": "sty-entaverse",
+      "title": "놀러와요 엔타버스",
+      "type": "story",
+      "status": "Published",
+      "cover": {
+        "path": "content/stories/sty-entaverse/assets/cover.webp",
+        "alt": "놀러와요 엔타버스 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "note": "Stories 리더 안내"
+    },
+    {
+      "rel": "related_to",
+      "target_id": "mus-firstflow-morning-light",
+      "title": "Morning Light",
+      "type": "music",
+      "status": "Published",
+      "cover": {
+        "path": "content/music/mus-firstflow-morning-light/assets/cover.png",
+        "alt": "Firstflow 앨범 커버",
+        "width": 1254,
+        "height": 1254
+      },
+      "note": "보컬 페르소나"
+    }
+  ],
+  "backlinks": [
+    {
+      "rel": "related_to",
+      "source_id": "mus-firstflow-morning-light",
+      "title": "Morning Light",
+      "type": "music",
+      "status": "Published"
+    },
+    {
+      "rel": "related_to",
+      "source_id": "mus-firstflow-off-script",
+      "title": "대본대로 안 돼",
+      "type": "music",
+      "status": "Published"
+    },
+    {
+      "rel": "related_to",
+      "source_id": "mus-firstflow-oh-my",
+      "title": "어머 어쩌지",
+      "type": "music",
+      "status": "Published"
+    },
+    {
+      "rel": "related_to",
+      "source_id": "mus-firstflow-our-season",
+      "title": "그 계절의 우리",
+      "type": "music",
+      "status": "Published"
+    },
+    {
+      "rel": "related_to",
+      "source_id": "mus-firstflow-pink-steps",
+      "title": "분홍빛 걸음",
+      "type": "music",
+      "status": "Published"
+    }
+  ],
+  "project": null
+}

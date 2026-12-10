@@ -1,26 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T01:37:19+00:00",
+  "generated_at": "2026-12-10T01:48:02+00:00",
   "audience": "public",
   "source": {
     "repo": "HyangDan2/Contents-Hub",
     "branch": "main",
-    "commit": "924c46d",
+    "commit": "efe8ebf",
     "generator": "build-content-index/1"
   },
   "counts": {
-    "total": 16,
+    "total": 18,
     "by_type": {
+      "character": 1,
       "music": 7,
       "novel": 2,
       "project": 5,
-      "story": 2
+      "story": 2,
+      "world": 1
     },
     "by_status": {
-      "Published": 16
+      "Published": 18
     }
   },
   "items": [
+    {
+      "id": "chr-hyangdani",
+      "type": "character",
+      "slug": "hyangdani",
+      "title": "향단이",
+      "description": "HD²LAB 안내자 페르소나. HD2 Stories 리더 안내와 HD2Lingo 학습 파트너로 쓰이는 승인 아바타 1종이 기준 원화이며, 표정·의상·포즈 시트는 아직 제작되지 않았다.",
+      "project_id": null,
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T10:45:00+09:00",
+      "cover": {
+        "path": "content/characters/chr-hyangdani/assets/avatar-approved.png",
+        "alt": "향단이 승인 아바타",
+        "width": 1024,
+        "height": 1024
+      },
+      "tags": [
+        "persona",
+        "guide",
+        "hyangdani"
+      ],
+      "detail": "data/items/chr-hyangdani.json"
+    },
     {
       "id": "mus-firstflow-our-season",
       "type": "music",
@@ -381,6 +406,28 @@
         "ongoing"
       ],
       "detail": "data/items/sty-valkyrie.json"
+    },
+    {
+      "id": "wld-entaverse",
+      "type": "world",
+      "slug": "entaverse",
+      "title": "엔타버스",
+      "description": "『놀러와요 엔타버스』의 배경이 되는 가상 공간. 공개된 작품 소개 문장만으로 정리한 세계관 기록이며, 장소·연표는 후속 회차에서 채운다.",
+      "project_id": "prj-entaverse",
+      "status": "Published",
+      "visibility": "Public",
+      "updated_at": "2026-12-10T10:45:00+09:00",
+      "cover": {
+        "path": "content/stories/sty-entaverse/assets/cover.webp",
+        "alt": "엔타버스 세계관 표지",
+        "width": 1024,
+        "height": 1536
+      },
+      "tags": [
+        "virtual-space",
+        "entaverse"
+      ],
+      "detail": "data/items/wld-entaverse.json"
     }
   ],
   "projects": [
@@ -389,7 +436,8 @@
       "title": "놀러와요 엔타버스",
       "kind": "series",
       "counts": {
-        "story": 1
+        "story": 1,
+        "world": 1
       },
       "works": [
         {
